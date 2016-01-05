@@ -10,9 +10,9 @@
    We suggest to use [gvm](https://github.com/moovweb/gvm) to manage the golang versions and your GOPATH.
    
    There is a known issue during installing go1.5.1 with GOROOT setting. Following is the solution. Please refer to [this issue](https://github.com/moovweb/gvm/issues/155) for more details easy.
-    gvm install go1.4 
-    gvm use go1.4 
-    export GOROOT_BOOTSTRAP=$GOROOT 
+    gvm install go1.4
+    gvm use go1.4
+    export GOROOT_BOOTSTRAP=$GOROOT
     gvm install go1.5.1
     gvm use go1.5.1
    
