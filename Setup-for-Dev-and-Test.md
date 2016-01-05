@@ -30,7 +30,7 @@ Clone the repository to your src tree of your $GOPATH
 ### Build the project
 
 ```
-        cd $GOPATH/src/github.com/vivowares/octopus
+	cd $GOPATH/src/github.com/vivowares/octopus
 	go build -a
 ```
 
