@@ -1,0 +1,1 @@
+ docker run -d -p 8080:8080 -p 8081:8081 -v /var/elasticsearch:/var/elasticsearch -v /etc/elasticsearch:/etc/elasticsearch -v /var/octopus:/var/octopus -v /etc/octopus:/etc/octopus -e "ES_HEAP_SIZE=512m" vivowares/octopus:0.0.1
