@@ -34,6 +34,14 @@ Clone the repository to your src tree of your $GOPATH
 	go build -a
 ```
 
+### Set OCTOPUS_HOME environment variable
+
+```
+	export OCTOPUS_HOME=$GOPATH/src/github.com/vivowares/octopus
+```
+
+**You may want to add this environment variable to your bash profile.**
+
 ### Run the migration for sqlite db
 
 ```
@@ -41,11 +49,9 @@ Clone the repository to your src tree of your $GOPATH
 	go run migration.go
 ```
 
-if you run into file permission issue, that means, you don't have the right permission to access either `/var/octopus/` or `/etc/octopus/`
+By default, Octopus creates db file under at `$OCTOPUS_HOME/db/octopus_development.db` for development mode and `$OCTOPUS_HOME/db/octopus_test.db` for test mode. 
 
-By default, Octopus creates db file under at `/var/octopus/octopus_development.db` for development mode and `/var/octopus/octopus_test.db` for test mode. 
-
-You can either create the directory and grant your user correct permission or change the default db location in `configs/octopus_development.yml` and `configs/octopus_test.yml`. We will refer to these two files as **configuration files** from going onwards.
+You can change the default db location in `configs/octopus_development.yml` and `configs/octopus_test.yml`. We will refer to these two files as **configuration files** from going onwards.
 
 ### Setup ES mappings for Octopus
 
@@ -86,7 +92,7 @@ For example:
 ```
 	./auto_test.sh -v -n 4
 ```
-Run all the unit tests for 4 times in verbose mode. All log outputs will be generated into auto_test.log, and will be overrided next time you run the tests.
+Run all the unit tests for 4 times in verbose mode. All log outputs will be generated into auto_test.log, and will be overridden next time you run the tests.
 
 ```
 	./auto_test.sh -vi -n 4
