@@ -102,7 +102,7 @@ There are a bunch of tests for testing race conditions. If you are interested in
 ```
 	./auto_test.sh -vif -n 1000
 ```
-It will run the tests for no more than 1000 times or util if fails. Or if you are more aggressive to run it endlessly util something fails. Do:
+It will run the tests for no more than 1000 times or util it fails. Or if you are more aggressive to run it endlessly util something fails. Do:
 
 ```
 	./auto_test.sh -vif -n 0
