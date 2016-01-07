@@ -1,5 +1,3 @@
-## Use Docker to deploy Octopus
-
 ### Prerequisites
 * Having a running linux server, with suggested minimal configuration of 1 CPU + 1GB Mem.
 * [Install Docker](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-getting-started). For more instructions about installing docker on other platform, please hit Docker's [official website](https://www.docker.com/)
@@ -24,7 +22,7 @@ docker run -d -p 8080:8080 -p 8081:8081 -e "ES_HEAP_SIZE=512m" -v /var/elasticse
 ```
 
 This will override the default configuration file for Octopus.
-For more detailed information about `octopus.yml`, please check [Configurations](#Octopus Configurations).
+For more detailed information about `octopus.yml`, please check [Configurations](https://github.com/vivowares/octopus/wiki/Configurations).
 
 And for more information about how to configurate Elasticsearch, please hit [here](https://www.elastic.co/guide/en/elasticsearch/reference/2.1/setup-configuration.html).
 
