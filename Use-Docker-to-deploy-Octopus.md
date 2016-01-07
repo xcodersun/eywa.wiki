@@ -1,7 +1,7 @@
 ## Use Docker to deploy Octopus
 
 ### Prerequisites
-* Having a running linux server. With suggested minimal configuration of 1 CPU + 1GB Mem.
+* Having a running linux server, with suggested minimal configuration of 1 CPU + 1GB Mem.
 * [Install Docker](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-getting-started). For more instructions about installing docker on other platform, please hit Docker's [official website](https://www.docker.com/)
 
 ### Running the container
