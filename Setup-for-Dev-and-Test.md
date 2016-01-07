@@ -1,5 +1,3 @@
-## Setup for Development and Testing
-
 ### Prerequisites
 * [Download and install Sqlite3](https://www.sqlite.org/download.html)
 * [Download and start Elasticsearch 2.1](https://www.elastic.co/guide/en/elasticsearch/reference/2.1/_installation.html)
