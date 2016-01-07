@@ -15,7 +15,7 @@ After 30 seconds or so, Octopus should be listening to your 8080 and 8081 port f
 
 ### Configurations
 
-The docker images comes with all default configurations for both Octopus and Elasticsearch.
+The docker image comes with all default configurations for both Octopus and Elasticsearch.
 You can customize with your own configurations by mounting `/etc/octopus/` and `/etc/elasticsearch`. 
 So if you have your own `octopus.yml` on your docker host at `/etc/octopus/octopus.yml`. You can do 
 
