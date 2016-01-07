@@ -13,7 +13,7 @@
     gvm use go1.4
     export GOROOT_BOOTSTRAP=$GOROOT
     gvm install go1.5.1
-    gvm use go1.5.1
+    gvm use go1.5.1 --default
 ```
    
 ### Download the project repo
