@@ -27,3 +27,7 @@ This will override the default configuration file for Octopus.
 For more detailed information about `octopus.yml`, please check [Configurations](#Octopus Configurations).
 
 And for more information about how to configurate Elasticsearch, please hit [here](https://www.elastic.co/guide/en/elasticsearch/reference/2.1/setup-configuration.html).
+
+### Running micro services separately
+
+It's often not suggested to run multiple micro services in side of one container. Docker image for running only Octopus will be coming soon.
