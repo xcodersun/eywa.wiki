@@ -1,1 +1,14 @@
- docker run -d -p 8080:8080 -p 8081:8081 -v /var/elasticsearch:/var/elasticsearch -v /etc/elasticsearch:/etc/elasticsearch -v /var/octopus:/var/octopus -v /etc/octopus:/etc/octopus -e "ES_HEAP_SIZE=512m" vivowares/octopus:0.0.1
+## Use Docker to deploy Octopus
+
+### Prerequisites
+* Having a running linux server. With suggested minimal configuration of 1 CPU + 1GB Mem.
+* [Install Docker](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-getting-started). For more instructions about installing docker on other platform, please hit Docker's [official website](https://www.docker.com/)
+
+### Running the container
+
+```
+docker run -d -p 8080:8080 -p 8081:8081 -e "ES_HEAP_SIZE=512m" -v /var/elasticsearch:/var/elasticsearch -v /var/octopus:/var/octopus vivowares/octopus
+```
+
+This will download the latest docker image and start both Elasticsearch and Octopus in the same container.
+After 30 seconds or so, Octopus should be listening to your 8080 and 8081 port for services.
