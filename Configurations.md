@@ -1,5 +1,3 @@
-## Configurations
-
 Octopus reads configurations from one please, octopus.yml. This page will tell you how to tune each of the configurations.
 
 ### The default octopus.yml
