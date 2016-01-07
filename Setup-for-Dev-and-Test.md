@@ -49,7 +49,7 @@ Clone the repository to your src tree of your $GOPATH
 
 By default, Octopus creates db file under at `$OCTOPUS_HOME/db/octopus_development.db` for development mode and `$OCTOPUS_HOME/db/octopus_test.db` for test mode. 
 
-You can change the default db location in `configs/octopus_development.yml` and `configs/octopus_test.yml`. We will refer to these two files as **configuration files** from going onwards.
+You can change the default db location in `configs/octopus_development.yml` and `configs/octopus_test.yml` and then build the entire project again. We will refer to these two files as **configuration files** from going onwards.
 
 ### Setup ES mappings for Octopus
 
