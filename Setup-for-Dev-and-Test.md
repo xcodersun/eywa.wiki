@@ -97,7 +97,7 @@ Run all the unit tests for 4 times in verbose mode. All log outputs will be gene
 ```
 Run both unit tests and integration tests for 4 times in verbose mode.
 
-There are a bunch of tests for testing race conditions. If you are interested in running the tests util if fails, you can do:
+There are a bunch of tests for testing race conditions. If you are interested in running the tests util it fails, you can do:
 
 ```
 	./auto_test.sh -vif -n 1000
