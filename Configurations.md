@@ -1,0 +1,37 @@
+## Configurations
+
+Octopus reads configurations from one please, octopus.yml. This page will tell you how to tune each of the configurations.
+
+### The default octopus.yml
+
+```
+service:
+  host: localhost
+  http_port: 8080
+  ws_port: 8081
+  pid_file: /var/octopus/octopus.pid
+connections:
+  registry: memory
+  nshards: 4
+  init_shard_size: 128
+  request_queue_size: 8
+  expiry: &expiry 300s
+  timeouts:
+    write: 2s
+    read: *expiry
+    request: 2s
+    response: 8s
+  buffer_sizes:
+    read: 1024
+    write: 1024
+indices:
+  host: localhost
+  port: 9200
+  number_of_shards: 8
+  number_of_replicas: 0
+  ttl_enabled: true
+  ttl: '336h'
+database:
+  db_type: sqlite3
+  db_file: /var/octopus/octopus.db
+```
