@@ -2,7 +2,7 @@ Octopus is designed in a layered fashion. On the top it has API layer, and then 
 
 #### API layer
 
-> This layer is served mostly for data visualizations. It consists of defining [channels](https://github.com/vivowares/octopus/wiki/Basic-Concepts#channel), [dashboards](https://github.com/vivowares/octopus/wiki/Basic-Concepts#channel) and also handles [queries](#).
+> This layer is served mostly for data visualizations. It consists of defining [channels](https://github.com/vivowares/octopus/wiki/Basic-Concepts#channel), [dashboards](https://github.com/vivowares/octopus/wiki/Basic-Concepts#channel) and also [query handlers](#).
 
 #### Connection Manager
 
