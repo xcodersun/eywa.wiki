@@ -2,6 +2,7 @@
 
 Octopus is essentially a connection manager that keeps track of the connected devices. But more than just connecting devices, it is also capable of controlling them, collecting the metrics sent from them, indexing the data, and providing query interfaces that can be used for data visualizations. Octopus lets the team of embedded system developers to forget about reinventing the backend services and provides a commonly used protocol, websocket, to make real-time control easily achievable.
 
+***
 ### Basic Concepts
 
 #### Channel
@@ -43,6 +44,7 @@ More message handlers will be supported soon, including **web hooks**, **alerter
 
 A dashboard is a collection of data visualizations. You can create a dashboard and in there define the graphs that you want to see. Octopus provides a easy-to-use interface to make sense of your data. And tutorial of graphing out of them is also available! Check out our [online demo](#) and play with it!
 
+***
 ### Components
 
 #### Connection Manager
@@ -57,7 +59,7 @@ Other than the backend services itself, Octopus uses [Elasticsearch](https://www
 
 We provide a default front-end application for easily access to the data. It is called [overlook](#), and is a subproject under Octopus. Checkout the [demo site](#) and you will get a sense of it.
 
-
+***
 ### Features
 
 Here is a complete list of supported features. And more will be supported.
@@ -78,6 +80,7 @@ Custom Alerters
 
 Please let us know if you want more features by creating issues. Pull requests are also very much welcome!
 
+***
 ### Performance
 
 How reliable is Octopus? Well we did a simple benchmark and the benchmark script is also available in the repo.
