@@ -1,7 +1,27 @@
 Once your clients are generating data to Octopus, you should be able to query various data out of it.
 This pages describes the simple query interfaces to achieve that goal.
 
-### Syntax
+For better understanding, let's take a look some example data.
+
+> Channel: water_level
+> Tags: location, reporter, weather
+> Fields: depth, width
+
+|timestamp|depth|location|reporter|weather|width|
+|----|-----|--------|--------|-------|-----|
+|1452296409000   |130 | us    |  kenny   | sunny    | 6   |
+|1452296278000   |153 | china |  yang    | sunny    | 1   |
+|1452296505000   |112 | china |  yang    | sunny    | 5   |
+|1452297212000  |167 | us    |  kenny   | cloudy    | 4   |
+|1452297385000  |109 | china |  kenny   | cloudy   | 8   |
+|1452297679000  |143 | us    |  yang    | cloud    | 9   |
+|1452298125000  |153 | us    |  yang    | sunny    | 10  |
+|1452298259000  |155 | china |  kenny   | sunny    | 3   |
+|1452298222000  |135 | us    |  yang    | sunny    | 3   |
+|1452298646000  |120 | china |  kenny   | cloudy   | 0   |
+|1452298866000  |null| china |  yang    | sunny    | 5   |
+
+### Some Basic Syntax
 ***
 #### Time Range Expression Syntax
 
@@ -32,7 +52,7 @@ For example, `1s` means 1 second, `2m` means 2 minutes, `12h` means 12 hours and
 Example:
 
 ```
-tags=location:eq:china,reporter:ne:kenny
+tags=location:eq:china,reporter:eq:kenny
 ```
 
 Multiple expressions are comma separated.
@@ -60,49 +80,49 @@ GET /channels/<channel_id>/query?field=<field>&tags=<tagging expression>&summary
 **example**
 
 ```bash
-GET /channels/1/query?field=depth&tags=reporter:eq:yang&filters=depth:gt:4&summary_type=avg&time_range=1449436224077:
+GET /channels/1/query?field=depth&tags=reporter:eq:yang&summary_type=avg&time_range=1449436224077:
 ```
 
 **response**
 
-```
+```json
 { "value" : 12.5 }
 ```
 
 For querying gauges,
 
-```
+```bash
 GET /channels/1/query?field=depth&tags=reporter:eq:yang&summary_type=last
 ```
 **response**
 
-```
+```json
 { "value" : 17.6 }
 ```
 
 ###*Query for Time Serials*
 
-This is used to query for a serial of timestamped values with applied summaries for each interval.
+This is used to query for a serial of timestamped values with applied summaries in each interval.
 
 **request**
 
-```
-GET /channels/<channel_id>/serials?field=<field>&tags=<tagging expression>&filters=<filtering expression>&summary_type=<summary_type>&time_range=<time_range expression>&time_interval=<interval expression>
+```bash
+GET /channels/<channel_id>/serials?field=<field>&tags=<tagging expression>&summary_type=<summary_type>&time_range=<time_range expression>&time_interval=<interval expression>
 ```
 
 `field`, `time_range`, `time_interval`, `summary_type` are required.
 
-`tags`, `filters` are optional.
+`tags` are optional.
 
 **example**
 
 ```
-GET /channels/1/serials?field=depth&tags=reporter:eq:yang&filters=depth:gt:15&summary_type=avg&time_range=1449436224077:1449436235379&time_interval=1s
+GET /channels/1/serials?field=depth&tags=reporter:eq:yang&summary_type=avg&time_range=1449436224077:1449436235379&time_interval=1s
 ```
 
 **response**
 
-```
+```json
 [
   { "timestamp": 1449456213000, "value": null },
   { "timestamp": 1449456214000, "value": null },
@@ -117,22 +137,22 @@ GET /channels/1/serials?field=depth&tags=reporter:eq:yang&filters=depth:gt:15&su
 ]
 ```
 
-The timestamp returned in response is always unix milliseconds from epoch.
+The timestamp returned in response is always unix milliseconds from epoch too.
 
 
-###*Query for Raw Data*
+#### Query for Raw Data
 
-This is usually for testing purposes.
+This is usually for testing purposes, or data exporting.
 
 **request**
 
 ```
-GET /channels/<channel_id>/raw?fields=<fields>&tags=<tagging expression>&filters=<filtering expression>&time_range=<time_range expression>
+GET /channels/<channel_id>/raw?fields=<fields>&tags=<tagging expression>&time_range=<time_range expression>
 ```
 
 `fields` and `time_range` are required.
 
-`tags`, `filters`, `order`, `limit` and `offset` are optional.
+`tags`, `order`, `limit` and `offset` are optional.
 
 `summary_type`, and `time_interval` are omitted.
 
@@ -141,12 +161,12 @@ GET /channels/<channel_id>/raw?fields=<fields>&tags=<tagging expression>&filters
 **example**
 
 ```
-GET /channels/1/raw?fields=depth,width&tags=reporter:eq:yang&filters=width:gt:4,width:le:10&time_range=1449436224077:1449436235379&order=desc&limit=3&offset=3
+GET /channels/1/raw?fields=depth,width&tags=reporter:eq:yang&time_range=1449436224077:1449436235379&order=desc&limit=3&offset=3
 ```
 
 **response**
 
-```
+```json
 {
   "depth": [
     { "timestamp": 1449456219387, "value": 153 },
