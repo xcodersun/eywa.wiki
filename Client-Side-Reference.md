@@ -20,7 +20,7 @@ curl -XPOST -H "AccessToken: abcdefg" "https://localhost:8081/channels/<channel_
   "temperature": 74.2
 }'
 ```
-We are assuming you have already read the example [channel definition](https://github.com/vivowares/octopus/wiki/A-Little-Introduction#channel).
+We are assuming you have already read the example [channel definition](https://github.com/vivowares/octopus/wiki/Basic-Concepts#channel).
 Since this channel was defined with a `indexer` as message handler. The data will be indexed and queryable almost instantly.
 
 #### via Websocket
