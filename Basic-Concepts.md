@@ -26,7 +26,7 @@ Here is an example channel formatted in json for monitoring hotel rooms:
 
 A channel typically comes with a name and description. But more importantly, it needs to know what data is expected from the sensors, which sensor is it, how should uploaded data be treated, and also the access_tokens for authenticating the sensor connection.
 
-##### Fields 
+#### Fields 
 
 > Fields are the expected data and their types. 
 
