@@ -37,6 +37,7 @@ SyncRequestMessage:  2
 ResponseMessage:     4
 ```
 
+#### AsyncRequestMessage
 To upload metrics to server, you will pick AsyncRequestMessage. A typical data format would be:
 
 ```
@@ -49,5 +50,22 @@ Note <message id> is used to identify each individual message and not particular
 See `connections.expiry` in [detailed configuration](https://github.com/vivowares/octopus/wiki/Configurations#details), will give your more idea.
 
 A websocket Ping message is a standard PingMessage type defined in [RFC 6455](https://tools.ietf.org/html/rfc6455) and the server will response back a PongMessage with plain text data indicating the milliseconds from epoch. Just to help the client to adjust timestamps. You can discard that if you don't feel that is needed.
+
+#### SyncRequestMessage & ResponseMessage
+SyncRequestMessage is used for server to send synchronous control message to the client. The message format will be something like:
+
+```
+2|12345|{"cooler":true}
+```
+
+This message is telling the client to turn on the cooler. And to respond back to server, a client should send back:
+
+```
+4|12345|{"cooler":false, "error": "powered off"}
+```
+Note the message id that is responded back to server is the same as what the client receives. This is because that Octopus uses this message id to keep track of synchronous messages.
+
+The response message can be basically anything: telling the error, or the success, or even more information. As long ad they can be understood by the requester.
+
 
 
