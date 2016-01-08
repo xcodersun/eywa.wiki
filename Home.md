@@ -35,4 +35,4 @@ Please let us know if you want more features by creating issues. Pull requests a
 
 How reliable is Octopus? Well we did a simple benchmark and the benchmark script is also available in the repo under `tasks` directory.
 
-On a very basic machine: 1 CPU + 1GB mem on [Digital Ocean](https://www.digitalocean.com/). A single Octopus node can keep track of more than 15k devices easily. More detail please check out [Performance](https://github.com/vivowares/octopus/wiki/Performance).
+On a very basic machine: 1 CPU + 1GB mem on [Digital Ocean](https://www.digitalocean.com/). A single Octopus node can keep track of more than 15k devices easily. For more detail please check out [Performance](https://github.com/vivowares/octopus/wiki/Performance).
