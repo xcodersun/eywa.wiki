@@ -31,6 +31,7 @@ Here is a complete list of supported features. And more will be supported.
 - [ ] Custom Alerters
 - [ ] M2M (machine to machine) communication
 - [ ] MQTT integration
+- [x] Dockerized image
 
 Please let us know if you want more features by creating issues. Pull requests are also very much welcome!
 
