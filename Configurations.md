@@ -1,8 +1,8 @@
-Octopus reads configurations from one please, octopus.yml. This page will tell you how to tune each of the configurations.
+Octopus reads configurations from one place, `octopus.yml`. This page will tell you how to tune each of the params.
 
 ### The default octopus.yml
 
-```
+```yaml
 service:
   host: localhost
   http_port: 8080
