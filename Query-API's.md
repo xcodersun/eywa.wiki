@@ -1,7 +1,7 @@
 Once your clients are generating data to Octopus, you should be able to query various data out of it.
 This pages describes the simple query interfaces to achieve that goal.
 
-### syntax
+### Syntax
 ***
 #### Time Range Expression Syntax
 
