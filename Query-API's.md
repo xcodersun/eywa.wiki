@@ -102,14 +102,14 @@ GET /channels/1/query?field=depth&tags=reporter:eq:yang&summary_type=last
 { "value" : 17.6 }
 ```
 
-###*Query for Time Serials*
+###*Query for Time Series*
 
-This is used to query for a serial of timestamped values with applied summaries in each interval.
+This is used to query for a series of timestamped values with applied summaries in each interval.
 
 **request**
 
 ```bash
-GET /channels/<channel_id>/serials?field=<field>&tags=<tagging expression>&summary_type=<summary_type>&time_range=<time_range expression>&time_interval=<interval expression>
+GET /channels/<channel_id>/series?field=<field>&tags=<tagging expression>&summary_type=<summary_type>&time_range=<time_range expression>&time_interval=<interval expression>
 ```
 
 `field`, `time_range`, `time_interval`, `summary_type` are required.
@@ -119,7 +119,7 @@ GET /channels/<channel_id>/serials?field=<field>&tags=<tagging expression>&summa
 **example**
 
 ```
-GET /channels/1/serials?field=depth&tags=reporter:eq:yang&summary_type=avg&time_range=1449436224077:1449436235379&time_interval=1s
+GET /channels/1/series?field=depth&tags=reporter:eq:yang&summary_type=avg&time_range=1449436224077:1449436235379&time_interval=1s
 ```
 
 **response**
