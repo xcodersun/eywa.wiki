@@ -25,7 +25,7 @@ For better understanding, let's take a look some example data.
 
 ### Some Basic Syntax
 ***
-#### Time Range Expression Syntax
+#### Time Range Expression
 
 All timestamps are **unix milliseconds from epoch**.
 
@@ -43,13 +43,13 @@ time_range=1449436224077:
 
 All time ranges should contain the start time.
 
-#### Time Interval Expression Syntax
+#### Time Interval Expression
 
 Time intervals are expressed in the format of `\d+[Mwdhms]`.
 
 For example, `1s` means 1 second, `2m` means 2 minutes, `12h` means 12 hours and `3d` means 3 days, `1w` means 1 week, and finally, 1M means 1 month.
 
-#### Tagging Expression Syntax
+#### Tagging Expression
 
 Example:
 
