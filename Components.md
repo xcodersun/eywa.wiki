@@ -8,7 +8,7 @@ Octopus is designed in a layered fashion. On the top it has API layer, and then 
 
 > On the lower level, Connection Manager keeps track of all connected websocket connections. Reclaim the resource once device is disconnected. Handles message passing between M2M(machine to machine) or S2M (server to machine)
 
-> Currently Octopus is a just single node application. Clustering feature is under heavy development, and we are looking forward to releasing it in the first half of 2016.
+> Currently Octopus is a just single node application. [Clustering](https://github.com/vivowares/octopus/wiki/Road-Map) feature is under heavy development, and we are looking forward to releasing it in the first half of 2016.
 
 #### Indexing Engine
 
