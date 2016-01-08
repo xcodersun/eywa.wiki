@@ -39,17 +39,46 @@ Octopus provides middlewares as **message handlers**. So far only the `indexer` 
 
 More message handlers will be supported soon, including **web hooks**, **alerters**, etc. Please check out [road map](https://github.com/vivowares/octopus/wiki/Road-Map) for more details.
 
-### Dashboard
+#### Dashboard
 
 A dashboard is a collection of data visualizations. You can create a dashboard and in there define the graphs that you want to see. Octopus provides a easy-to-use interface to make sense of your data. And tutorial of graphing out of them is also available! Check out our [online demo](#) and play with it!
 
 ### Components
 
-Currently Octopus is a single node application, we've put clustering for scalability into our road map and it will be our milestone for the early 2016. Stay tuned for that!
+#### Connection Manager
+
+Currently Octopus is a single node connection manager, we've put clustering for scalability into our road map and it will be our milestone for the early 2016. Stay tuned for that!
+
+#### Indexing Engine
 
 Other than the backend services itself, Octopus uses [Elasticsearch](https://www.elastic.co/products/elasticsearch) as indexing engine. We've heard of requests of using other NoSql database such as [influxdb](https://influxdata.com/) or [mongodb](https://www.mongodb.org/). Supporting them will be discussed but Elasticsearch will be more than capable for most of the requirements. 
 
+#### Data Visualization
+
+We provide a default front-end application for easily access to the data. It is called [overlook](#), and is a subproject under Octopus. Checkout the [demo site](#) and you will get a sense of it.
+
+
 ### Features
 
+Here is a complete list of supported features. And more will be supported.
+
+Connection Manager
+Device Control
+Basic Authentication
+SSL protection
+Data Indexing
+Data Export
+Data Retention
+Data Visualization
+Query Interface
+
+Clustering
+Custom Web hooks
+Custom Alerters
+
+Please let us know if you want more features by creating issues. Pull requests are also very much welcome!
 
 ### Performance
+
+How reliable is Octopus? Well we did a simple benchmark and the benchmark script is also available in the repo.
+On a very basic setup: 1 CPU + 1GB mem on [Digital Ocean](https://www.digitalocean.com/). A single Octopus node can keep track of more than 15k devices easily. More detail please hit our [blog post](#).
