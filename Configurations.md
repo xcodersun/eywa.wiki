@@ -1,6 +1,6 @@
 Octopus reads configurations from one place, `octopus.yml`. This page will tell you how to tune each of the params.
 
-### The default octopus.yml
+#### The default octopus.yml
 
 ```yaml
 service:
@@ -34,7 +34,7 @@ database:
   db_file: /var/octopus/octopus.db
 ```
 
-## Details
+#### Details
 
 | name        | description  |
 | :------------- |:-------------|
