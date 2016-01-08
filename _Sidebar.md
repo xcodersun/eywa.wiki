@@ -8,6 +8,8 @@
 
 [Client Side Reference](https://github.com/vivowares/octopus/wiki/Client-Side-Reference)
 
+[Query API's](https://github.com/vivowares/octopus/wiki/Query-API's)
+
 [Configurations](https://github.com/vivowares/octopus/wiki/Configurations)
 
 [Setup for Dev and Test](https://github.com/vivowares/octopus/wiki/Setup-for-Dev-and-Test)
