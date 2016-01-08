@@ -1,10 +1,10 @@
 Octopus is designed in a layered fashion. On the top it has API layer, and then comes with Connection Manager. Data is indexing by Connection Manager into Index Engine. 
 
-### API layer
+#### API layer
 
 This layer is served mostly for data visualizations. It consists of defining [channels](#), [dashboards](#) and also handles [queries](#).
 
-### Connection Manager
+#### Connection Manager
 
 On the lower level, Connection Manager keeps track of all connected websocket connections. Reclaim the resource once device is disconnected. Handles message passing between M2M(machine to machine) or S2M (server to machine)
 
