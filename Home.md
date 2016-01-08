@@ -1,6 +1,6 @@
 ### A Little Introduction
 
-#### What is Octopus
+#### What is Octopus?
 
 Octopus is essentially a connection manager that keeps track of the connected devices. But more than just connecting devices, it is also capable of controlling them, collecting the metrics sent from them, indexing the data, and providing query interfaces that can be used for data visualizations. 
 
