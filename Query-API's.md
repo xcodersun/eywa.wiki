@@ -49,17 +49,17 @@ Since the value is aggregated according to `summary_type`, the returned value wo
 
 **request**
 
-```
-GET /channels/<channel_id>/query?field=<field>&tags=<tagging expression>&filters=<filtering expression>&summary_type=<summary_type>&time_range=<time_range expression>
+```bash
+GET /channels/<channel_id>/query?field=<field>&tags=<tagging expression>&summary_type=<summary_type>&time_range=<time_range expression>
 ```
 
-`field` and `summary_type` are required.
+`field`, `summary_type`, and `time_range` are required.
 
-`tags`, `filters`, `time_range` are optional.
+`tags` is optional.
 
 **example**
 
-```
+```bash
 GET /channels/1/query?field=depth&tags=reporter:eq:yang&filters=depth:gt:4&summary_type=avg&time_range=1449436224077:
 ```
 
