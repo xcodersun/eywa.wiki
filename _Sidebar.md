@@ -10,6 +10,8 @@
 
 [Query API's](https://github.com/vivowares/octopus/wiki/Query-API's)
 
+[Control the Devices](https://github.com/vivowares/octopus/wiki/Control-the-Devices)
+
 [Configurations](https://github.com/vivowares/octopus/wiki/Configurations)
 
 [Setup for Dev and Test](https://github.com/vivowares/octopus/wiki/Setup-for-Dev-and-Test)
