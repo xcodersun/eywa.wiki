@@ -1,8 +1,11 @@
-1. Clustering
-2. Device talk to each other
-3. Streaming
-4. Http Uploader
-5. MQTT
-6. AllJoy
-7. Custom Web Hooks
-8. Custom Alerters
+List of features we want to support. Ordered by priority:
+
+* M2M communication
+* Clustering
+* Custom Web Hooks
+* Custom Alerters
+* MQTT integration
+* Data Streaming
+
+Please feel free to create issues if you think any of other features are important.
+Pull requests are also very much welcome!
