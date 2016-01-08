@@ -6,6 +6,7 @@ Octopus is essentially a connection manager that keeps track of the connected de
 ### Basic Concepts
 
 #### Channel
+
 Channel is a logical group of connections. They should share the same authentication keys, similar data schema, 
 and the same handlers of their messages.
 
@@ -64,19 +65,18 @@ We provide a default front-end application for easily access to the data. It is 
 
 Here is a complete list of supported features. And more will be supported.
 
-Connection Manager
-Device Control
-Basic Authentication
-SSL protection
-Data Indexing
-Data Export
-Data Retention
-Data Visualization
-Query Interface
-
-Clustering
-Custom Web hooks
-Custom Alerters
+- [x] Connection Manager
+- [x] Device Control
+- [x] Basic Authentication
+- [x] SSL protection
+- [x] Data Indexing
+- [x] Data Export
+- [x] Data Retention
+- [x] Data Visualization
+- [x] Query Interface
+- [ ] Clustering
+- [ ] Custom Web hooks
+- [ ] Custom Alerters
 
 Please let us know if you want more features by creating issues. Pull requests are also very much welcome!
 
