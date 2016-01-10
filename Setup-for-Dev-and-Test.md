@@ -38,7 +38,7 @@ Clone the repository to your src tree of your $GOPATH
 	export OCTOPUS_HOME=$GOPATH/src/github.com/vivowares/octopus
 ```
 
-**You may want to add this environment variable to your bash profile.**
+**Note that `OCTOPUS_HOME` should be absolute path. And you may want to add this environment variable to your bash profile.**
 
 ### Run migration for sqlite db
 
