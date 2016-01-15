@@ -14,6 +14,8 @@
 
 [Configurations](https://github.com/vivowares/octopus/wiki/Configurations)
 
+[Security](https://github.com/vivowares/octopus/wiki/Security)
+
 [Setup for Dev and Test](https://github.com/vivowares/octopus/wiki/Setup-for-Dev-and-Test)
 
 [Road Map](https://github.com/vivowares/octopus/wiki/Road-Map)
