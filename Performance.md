@@ -26,8 +26,8 @@ security:
       key: abcdefg123456789
       iv: abcdefg123456789
   ssl:
-    certfile: 
-    keyfile: 
+    certfile:
+    keyfile:
 connections:
   registry: memory
   nshards: 8
@@ -100,10 +100,11 @@ We skipped the indexing while benchmarking Octopus. Because with indexing, the p
 
 >cpu percentage: 23.6%
 
->memory percentage: 73% 
+>memory percentage: 73%
 
 
-Aftering pushing the number of connections to 45,000. Octopus was killed by system due to 
+Aftering pushing the number of connections to 45,000. Octopus was killed by system due to
 memory usage.
 
-*We believe a 8CPU/32GB server or up, can track more than 1 million devices.*
+*We believe that with some tcp tunning, an 8CPU/32GB server or up, can track more than 1 million devices.*
+*We will try to setup another benchmark test to see how to make this happen.*
