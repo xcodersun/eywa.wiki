@@ -3,6 +3,7 @@
 * [Download and start Elasticsearch 2.1](https://www.elastic.co/guide/en/elasticsearch/reference/2.1/_installation.html)
    
    We use default ES settings locally, which means you should start your ES at port 9200
+* Install ES plugins
 * Install go1.5.1
    
    We suggest to use [gvm](https://github.com/moovweb/gvm) to manage the golang versions and your GOPATH.
