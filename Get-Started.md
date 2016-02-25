@@ -28,7 +28,7 @@ You can check if eywa is alive by:
 Which should return something like:
 
 ```json
-  {"greeting":"with Eywa, we connect"}
+  {"greeting":"I See You..."}
 ```
 
 Install different components separately
