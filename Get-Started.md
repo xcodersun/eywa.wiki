@@ -1,0 +1,70 @@
+**Eywa** currently uses [sqlite3](https://www.sqlite.org/) as database store, while all the indices are stored in [Elasticsearch](https://www.elastic.co/products/elasticsearch). So to install Eywa, you can either [Run with Docker]() or [Install different components separately]().
+
+Prerequisites
+-------------
+
+* Having a running linux server, with suggested minimal configuration of 1 CPU + 1GB Mem.
+
+Run with Docker
+---------------
+
+* [Install Docker on Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-getting-started). For more instructions about installing docker on other platform, please hit Docker's [official website](https://www.docker.com/)
+
+* Running the container
+
+```bash
+  docker run -d -p 8080:8080 -p 8081:8081 -e "ES_HEAP_SIZE=512m" -v /var/elasticsearch:/var/elasticsearch -v /var/eywa:/var/eywa vivowares/eywa:latest
+```
+
+This will download our latest docker image and start both Elasticsearch and Eywa in the same container.
+After a couple of seconds or so, Eywa should be listening to both 8080 and 8081 ports.
+
+You can check if eywa is alive by:
+
+```bash
+  curl localhost:8080/
+```
+
+Which should return something like:
+
+```json
+  {"greeting":"with Eywa, we connect"}
+```
+
+Install different components separately
+---------------------------------------
+
+* [Install Sqlite3](https://www.sqlite.org/download.html)
+* [Install Elasticsearch(2.1)](https://www.elastic.co/guide/en/elasticsearch/reference/2.1/_installation.html)
+* [Install mapper-size plugin](https://www.elastic.co/guide/en/elasticsearch/plugins/2.1/mapper-size.html)
+
+  We use default ES settings locally, which means you should start your ES at port 9200.
+  You will need to restart Elasticsearch after installing plugins.
+
+* Install go1.5.1
+
+   We suggest to use [gvm](https://github.com/moovweb/gvm) to manage the golang versions and your $GOPATH.
+
+   There is a known issue during installing go1.5.1 with $GOROOT setting. Following is the solution. Please refer to [this issue](https://github.com/moovweb/gvm/issues/155) for more details.
+
+```bash
+  gvm install go1.4
+  gvm use go1.4
+  export GOROOT_BOOTSTRAP=$GOROOT
+  gvm install go1.5.1
+  gvm use go1.5.1 --default
+```
+
+* Install Eywa
+
+```bash
+  go install github.com/vivowares/eywa
+```
+
+Now you have eywa installed. However, to start the service, you will provide a configuration file at `/etc/eywa/eywa.yml`. The [example](https://github.com/vivowares/eywa/blob/master/configs/eywa.example.yml) config file provides pretty good default values already. Simply copy the content from there and paste it to your server.
+
+
+
+
+
+
