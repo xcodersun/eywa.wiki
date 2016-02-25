@@ -1,3 +1,6 @@
+Eywa looks at `/etc/eywa/eywa.yml` for configs by default. 
+You can also provide other locations by appending `-conf=<file location>` to your commands.
+
 Here is a table of configs for Eywa:
 
 | name        | description  |
