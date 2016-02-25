@@ -31,6 +31,8 @@ Which should return something like:
   {"greeting":"I See You..."}
 ```
 
+Woo-ho, that was easy, Eywa now is ready to serve.
+
 Install different components separately
 ---------------------------------------
 
