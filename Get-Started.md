@@ -65,7 +65,7 @@ If you want to run each component of Eywa separately, you can follow this instru
   go install github.com/vivowares/eywa
 ```
 
-Now you have eywa installed. However, to start the service, you will provide a configuration file at `/etc/eywa/eywa.yml`. The [example](https://github.com/vivowares/eywa/blob/master/configs/eywa.example.yml) config file provides pretty good default values already. Simply copy the content from there and paste it to your server.
+Now you have eywa installed. However, to start the service, you have to provide a configuration file at `/etc/eywa/eywa.yml`. The [example](https://github.com/vivowares/eywa/blob/master/configs/eywa.example.yml) config file provides pretty good default values already. Simply copy the content from there and paste it to your server.
 
 
 
