@@ -44,8 +44,7 @@ If you want to run each component of Eywa separately, you can follow this instru
 * [Install Elasticsearch 2.1](https://www.elastic.co/guide/en/elasticsearch/reference/2.1/_installation.html)
 * [Install mapper-size plugin](https://www.elastic.co/guide/en/elasticsearch/plugins/2.1/mapper-size.html)
 
-We use default ES settings locally, which means you should start your ES at port 9200. You will need to restart Elasticsearch after installing plugins.
-
+For information about how to config Elasticsearch, you should be able to find their [official documentation](https://www.elastic.co/guide/en/elasticsearch/reference/2.1/setup-configuration.html) pretty helpful.
 * Install go1.5.1
 
    We suggest to use [gvm](https://github.com/moovweb/gvm) to manage the golang versions and your $GOPATH.
