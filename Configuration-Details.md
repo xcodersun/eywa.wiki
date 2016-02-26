@@ -21,7 +21,7 @@ Here is a table of configs for Eywa:
 |websocket_connections.expiry| Websocket clients need to regularly Ping Eywa in order to keep the connection alive. Tune this parameter if your client is Pinged less often than per 5 min. |
 |websocket_connections.timeouts.write| If the request to the client takes more than this value, connection will be considered dead. |
 |websocket_connections.timeouts.read| Alias to `websocket_connections.expiry`. |
-|websocket_connections.timeouts.request| If the requests are not sent successfully within this value, request will be considered failure. The cause can either be connection slowness of too many requests are queued up. Connection won't be considered dead as oppose to `connections.timeouts.write`. |
+|websocket_connections.timeouts.request| If the requests are not sent successfully within this value, request will be considered failure. The cause can either be connection slowness or too many requests are queued up. Connection won't be considered dead as oppose to `connections.timeouts.write`. |
 |websocket_connections.timeouts.response| For some requests that require clients' response, the requester wait for this amount of time. Increase it if you know you local network is slow. |
 |websocket_connections.buffer_sizes.read| The buffer size for reading from the client. |
 |websocket_connections.buffer_sizes.write| The buffer size for writing to the client. |
