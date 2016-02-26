@@ -12,8 +12,8 @@ Here is a table of configs for Eywa:
 |security.dashboard.token_expiry| Settings for token to expire. |
 |security.dashboard.aes.key| AES key for encrypting auth tokens. Set it to 16 bytes string. |
 |security.dashboard.aes.iv| AES iv for pairing with AES key. Set it to a different 16 bytes string. |
-|security.ssl.certfile| Location of SSL certificate file. Leave if blank if you don't have |
-|security.ssl.keyfile| Location of SSL key file. Leave if blank if you don't have |
+|security.ssl.certfile| Location of SSL certificate file. Leave it blank if you don't have |
+|security.ssl.keyfile| Location of SSL key file. Leave it blank if you don't have |
 |websocket_connections.registry| Registry which stores the information about the connections. So far we only support in-memory registry. Redis, Dynamo, or Other key-value stores will be supported soon. |
 |websocket_connections.nshards| Number of shards that tracks websocket connections. Tune this with respect to number of your cores. Suggest values is from 2 x nprocs to 3 x nprocs. |
 |websocket_connections.init_shard_size| Initial size of each shard. Increase this if you have more than 10k devices to get connected at the time of starting Eywa. |
