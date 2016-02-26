@@ -30,7 +30,7 @@ Here is a table of configs for Eywa:
 |indices.port| The Elasticsearch port. |
 |indices.number_of_shards| The number of shards of time series data. The default value may gave you enough performance already. |
 |indices.number_of_replicas| The number of replicas of time series data. If you are running with micro services separately and you need data redundancy, increase this value. But indexing latency will be introduced.|
-|indices.ttl_enabled| Enable the data retention.|
+|indices.ttl_enabled| Enable the data retention. By default, it is disabled. |
 |indices.ttl| The time series data retention period.|
 |database.db_type| The type of database, default: sqlite3.  MySql or Postgres will be supported soon.|
 |database.db_file| The database file for sqlite3. |
