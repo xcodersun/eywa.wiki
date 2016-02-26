@@ -5,7 +5,7 @@ If you find any issues/bugs or have specific feature requests please [report to 
 Table of Contents
 -----------------
 
-* [Get Started]()
+* [Get Started](https://github.com/vivowares/eywa/wiki/Get-Started)
   * [Install Eywa]()
     * [Install with Docker]()
     * [Install Separate Components]()
