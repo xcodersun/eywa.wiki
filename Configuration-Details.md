@@ -37,19 +37,19 @@ Here is a table of configs for Eywa:
 |logging.eywa.filename| The log filename for Eywa's main logger. |
 |logging.eywa.maxsize| The maxsize of the main logger. If it goes beyond this size, Eywa will try to rotate it. |
 |logging.eywa.maxage| The number of days to retain old log files based on the timestamp encoded in their filename. |
-|logging.eywa.maxbackups| The maximum number of old log files to retain |
+|logging.eywa.maxbackups| The maximum number of old log files to retain. |
 |logging.eywa.level| Log level of Eywa's main logger. |
 |logging.eywa.buffer_size| Buffer size of Eywa's main logger. Before it's filled, logs won't be flushed to disk. |
 |logging.indices.filename| The log filename for Eywa's indexing logger. |
 |logging.indices.maxsize| The maxsize of the indexing logger. If it goes beyond this size, Eywa will try to rotate it. |
 |logging.indices.maxage| The number of days to retain old log files based on the timestamp encoded in their filename. |
-|logging.indices.maxbackups| The maximum number of old log files to retain |
+|logging.indices.maxbackups| The maximum number of old log files to retain. |
 |logging.indices.level| Log level of Eywa's indexing logger. |
 |logging.indices.buffer_size| Buffer size of Eywa's indexing logger. Before it's filled, logs won't be flushed to disk. |
 |logging.database.filename| The log filename for Eywa's database logger. |
 |logging.database.maxsize| The maxsize of the database logger. If it goes beyond this size, Eywa will try to rotate it. |
 |logging.database.maxage| The number of days to retain old log files based on the timestamp encoded in their filename. |
-|logging.database.maxbackups| The maximum number of old log files to retain |
+|logging.database.maxbackups| The maximum number of old log files to retain. |
 |logging.database.level| Log level of Eywa's database logger. |
 |logging.database.buffer_size| Buffer size of Eywa's database logger. Before it's filled, logs won't be flushed to disk. |
 
