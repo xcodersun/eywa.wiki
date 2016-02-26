@@ -8,7 +8,8 @@ Prerequisites
 Run with Docker
 ---------------
 
-* [Install Docker on Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-getting-started). For more instructions about installing docker on other platform, please hit Docker's [official website](https://www.docker.com/)
+* Install Docker
+> This [link](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-getting-started) provides detailed instructions on how to install docker on ubuntu. For more instructions about installing docker on other platform, please hit Docker's [official website](https://www.docker.com/)
 
 * Running the container
 
