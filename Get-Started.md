@@ -41,8 +41,9 @@ Install different components separately
 If you want to run each component of Eywa separately, you can follow this instruction to install them one by one.
 
 * [Install Sqlite3](https://www.sqlite.org/download.html)
-* [Install Elasticsearch 2.1](https://www.elastic.co/guide/en/elasticsearch/reference/2.1/_installation.html)
 * [Install mapper-size plugin](https://www.elastic.co/guide/en/elasticsearch/plugins/2.1/mapper-size.html)
+* [Install Elasticsearch 2.1](https://www.elastic.co/guide/en/elasticsearch/reference/2.1/_installation.html)
+
 
   We use default ES settings locally, which means you should start your ES at port 9200.
   You will need to restart Elasticsearch after installing plugins.
