@@ -1,0 +1,55 @@
+Here is a table of configs for Eywa:
+
+| name        | description  |
+| :------------- |:-------------|
+|auto_reload| Periodically reload configs, set to 0s means do not reload. |
+|service.host| Host name that Eywa will be binding to. |
+|service.api_port| API port that Eywa will be listening to. |
+|service.device_port| Device port that Eywa will be accepting connections from. |
+|service.pid_file| File that records the current running Eywa's pid. (Not recommended to change) |
+|security.dashboard.username| Dashboard username. |
+|security.dashboard.password| Password for the dashboard user. |
+|security.dashboard.token_expiry| Settings for token to expire. |
+|security.dashboard.aes.key| AES key for encrypting auth tokens. Set it to 16 bytes string. |
+|security.dashboard.aes.iv| AES iv for pairing with AES key. Set it to a different 16 bytes string. |
+|security.ssl.certfile| Location of SSL certificate file. Leave if blank if you don't have |
+|security.ssl.keyfile| Location of SSL key file. Leave if blank if you don't have |
+|websocket_connections.registry| Registry which stores the information about the connections. So far we only support in-memory registry. Redis, Dynamo, or Other key-value stores will be supported soon. |
+|websocket_connections.nshards| Number of shards that tracks websocket connections. Tune this with respect to number of your cores. Suggest values is from 2 x nprocs to 3 x nprocs. |
+|websocket_connections.init_shard_size| Initial size of each shard. Increase this if you have more than 10k devices to get connected at the time of starting Eywa. |
+|websocket_connections.request_queue_size| Each websocket connections can queue up some requests. Increase this size if you have bursts of requests going into one single connection and that connection won't be able to consume quickly. Any request that gets backlogged beyond this size, will be dropped and returned as failure. |
+|websocket_connections.expiry| Websocket clients need to regularly Ping Eywa in order to keep the connection alive. Tune this parameter if your client is Pinged less often than per 5 min. |
+|websocket_connections.timeouts.write| If the request to the client takes more than this value, connection will be considered dead. |
+|websocket_connections.timeouts.read| Alias to `websocket_connections.expiry`. |
+|websocket_connections.timeouts.request| If the requests are not sent successfully within this value, request will be considered failure. The cause can either be connection slowness of too many requests are queued up. Connection won't be considered dead as oppose to `connections.timeouts.write`. |
+|websocket_connections.timeouts.response| For some requests that require clients' response, the requester wait for this amount of time. Increase it if you know you local network is slow. |
+|websocket_connections.buffer_sizes.read| The buffer size for reading from the client. |
+|websocket_connections.buffer_sizes.write| The buffer size for writing to the client. |
+|indices.disable| Turn this on if you don't want to index your data. Defaults to false. |
+|indices.host| The Elasticsearch host. |
+|indices.port| The Elasticsearch port. |
+|indices.number_of_shards| The number of shards of time series data. The default value may gave you enough performance already. |
+|indices.number_of_replicas| The number of replicas of time series data. If you are running with micro services separately and you need data redundancy, increase this value. But indexing latency will be introduced.|
+|indices.ttl_enabled| Enable the data retention.|
+|indices.ttl| The time series data retention period.|
+|database.db_type| The type of database, default: sqlite3.  MySql or Postgres will be supported soon.|
+|database.db_file| The database file for sqlite3. |
+|logging.eywa.filename| The log filename for Eywa's main logger. |
+|logging.eywa.maxsize| The maxsize of the main logger. If it goes beyond this size, Eywa will try to rotate it. |
+|logging.eywa.maxage| The number of days to retain old log files based on the timestamp encoded in their filename. |
+|logging.eywa.maxbackups| The maximum number of old log files to retain |
+|logging.eywa.level| Log level of Eywa's main logger. |
+|logging.eywa.buffer_size| Buffer size of Eywa's main logger. Before it's filled, logs won't be flushed to disk. |
+|logging.indices.filename| The log filename for Eywa's indexing logger. |
+|logging.indices.maxsize| The maxsize of the indexing logger. If it goes beyond this size, Eywa will try to rotate it. |
+|logging.indices.maxage| The number of days to retain old log files based on the timestamp encoded in their filename. |
+|logging.indices.maxbackups| The maximum number of old log files to retain |
+|logging.indices.level| Log level of Eywa's indexing logger. |
+|logging.indices.buffer_size| Buffer size of Eywa's indexing logger. Before it's filled, logs won't be flushed to disk. |
+|logging.database.filename| The log filename for Eywa's database logger. |
+|logging.database.maxsize| The maxsize of the database logger. If it goes beyond this size, Eywa will try to rotate it. |
+|logging.database.maxage| The number of days to retain old log files based on the timestamp encoded in their filename. |
+|logging.database.maxbackups| The maximum number of old log files to retain |
+|logging.database.level| Log level of Eywa's database logger. |
+|logging.database.buffer_size| Buffer size of Eywa's database logger. Before it's filled, logs won't be flushed to disk. |
+
