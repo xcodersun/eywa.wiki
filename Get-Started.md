@@ -67,7 +67,9 @@ We suggest to use [gvm](https://github.com/moovweb/gvm) to manage golang version
 
 Now you have eywa installed. However, to start the service, you have to provide a configuration file at default location, `/etc/eywa/eywa.yml`.  
 
-Detailed configurations can be found here. But the [example](https://github.com/vivowares/eywa/blob/master/configs/eywa.example.yml) config file has pretty good default values already. Simply copy the content from there and paste it to your server. And after hitting this command, you will be good to go:
+Detailed configurations can be found [here](https://github.com/vivowares/eywa/wiki/Configurate-Eywa). But the [example](https://github.com/vivowares/eywa/blob/master/configs/eywa.example.yml) config file has pretty good default values already. Simply copy it form there, and make sure you have the right permission on all the paths mentioned in that config.
+
+And after hitting this command, you will be good to go:
 
 ```bash
   export EYWA_HOME=$(dirname $(which eywa)); eywa migrate && eywa setup_es; eywa serve
