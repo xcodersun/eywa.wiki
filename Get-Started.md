@@ -17,7 +17,7 @@ Run with Docker
   docker run -d -p 8080:8080 -p 8081:8081 -e "ES_HEAP_SIZE=512m" -v /var/elasticsearch:/var/elasticsearch -v /var/eywa:/var/eywa vivowares/eywa:latest
 ```
 
-This will download our latest docker image and start both Elasticsearch and Eywa in the same container.
+This will download our latest docker image and start both Elasticsearch and Eywa in the same container. Elasticsearch will be using minimal configuration of 512mb memory, and Eywa will be using default setup too.
 After a couple of seconds or so, Eywa should be listening to both 8080 and 8081 ports.
 
 You can check if eywa is alive by:
