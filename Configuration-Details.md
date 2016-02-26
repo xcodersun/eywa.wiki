@@ -1,3 +1,5 @@
+Eywa looks at `/etc/eywa/eywa.yml` for configurations by default. You can pass any file location you want by appending `-conf=<your file location>` at the time of starting your service.
+
 Here is a table of configs for Eywa:
 
 | name        | description  |
@@ -52,4 +54,3 @@ Here is a table of configs for Eywa:
 |logging.database.maxbackups| The maximum number of old log files to retain. |
 |logging.database.level| Log level of Eywa's database logger. |
 |logging.database.buffer_size| Buffer size of Eywa's database logger. Before it's filled, logs won't be flushed to disk. |
-
