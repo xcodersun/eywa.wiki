@@ -10,7 +10,7 @@ Table of Contents
     * [Run with Docker](https://github.com/vivowares/eywa/wiki/Get-Started#run-with-docker)
     * [Install different components separately](https://github.com/vivowares/eywa/wiki/Get-Started#install-different-components-separately)
   * [Configurate Eywa]()
-    * [Configuration Details]()
+    * [Configuration Details](https://github.com/vivowares/eywa/wiki/Configuration-Details)
 * [Basic Concepts](https://github.com/vivowares/eywa/wiki/Basic-Concepts)
 * [Connect to Eywa]()
   * [Ping to Eywa]()
