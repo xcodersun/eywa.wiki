@@ -11,7 +11,7 @@ Table of Contents
     * [Install Separate Components]()
   * [Configurate Eywa]()
     * [Configuration Details]()
-* [Basic Concepts]()
+* [Basic Concepts](https://github.com/vivowares/eywa/wiki/Basic-Concepts)
 * [Connect to Eywa]()
   * [Ping to Eywa]()
   * [Send data to Eywa]()
