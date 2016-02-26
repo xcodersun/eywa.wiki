@@ -6,7 +6,7 @@ Table of Contents
 -----------------
 
 * [Get Started](https://github.com/vivowares/eywa/wiki/Get-Started)
-  * [Install Eywa]()
+  * [Install Eywa](https://github.com/vivowares/eywa/wiki/Get-Started)
     * [Run with Docker](https://github.com/vivowares/eywa/wiki/Get-Started#run-with-docker)
     * [Install different components separately](https://github.com/vivowares/eywa/wiki/Get-Started#install-different-components-separately)
   * [Configurate Eywa]()
