@@ -21,7 +21,7 @@ Run with Docker
 > This will download our latest docker image and start both Elasticsearch and Eywa in the same container. Elasticsearch will be using minimal configuration of 512mb memory, and Eywa will be using default setup too.
 After a couple of seconds or so, Eywa should be listening to both 8080 and 8081 ports.
 
-You can check if eywa is alive by:
+    You can check if eywa is alive by:
 
 ```bash
   curl localhost:8080/
