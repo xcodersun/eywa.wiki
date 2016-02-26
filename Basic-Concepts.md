@@ -1,4 +1,4 @@
-There are some basic concepts that you should know about before you can connect your devices to Eywa. For example, Eywa needs to know what data your device is sending, and along with some meta data to describe the data. All these information should be predefined in something we call **Channel**.
+There are some basic concepts that you should know about Eywa, before you can connect your devices to it. For example, Eywa needs to know what data your device is sending, and along with some meta data to describe the data. All these information should be predefined in something we call **Channel**.
 
 Channel
 -------
