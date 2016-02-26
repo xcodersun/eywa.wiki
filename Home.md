@@ -17,7 +17,7 @@ Table of Contents
     * [via HTTP]()
     * [via WebSocket]()
   * [Send data to Device]()
-* [Query Eywa]()
+* [Query Eywa](https://github.com/vivowares/eywa/wiki/Query-Eywa)
 * [Performance]()
 * [Road Map]()
 * [Setup for Dev/Test]()
