@@ -30,19 +30,19 @@ Here is a table of configs for Eywa:
 |websocket_connections.buffer_sizes.read| The buffer size for reading from the client. | 1024 bytes |
 |websocket_connections.buffer_sizes.write| The buffer size for writing to the client. | 1024 bytes | 
 |indices.disable| Turn this on if you don't want to index your data.  | false |
-|indices.host| The Elasticsearch host. |
-|indices.port| The Elasticsearch port. |
-|indices.number_of_shards| The number of shards of time series data. The default value may gave you enough performance already. |
-|indices.number_of_replicas| The number of replicas of time series data. If you are running with micro services separately and you need data redundancy, increase this value. But indexing latency will be introduced.|
-|indices.ttl_enabled| Enable the data retention. By default, it is disabled. |
-|indices.ttl| The time series data retention period.|
-|database.db_type| The type of database, default: sqlite3.  MySql or Postgres will be supported soon.|
-|database.db_file| The database file for sqlite3. |
-|logging.eywa.filename| The log filename for Eywa's main logger. |
-|logging.eywa.maxsize| The maxsize of the main logger. If it goes beyond this size, Eywa will try to rotate it. |
-|logging.eywa.maxage| The number of days to retain old log files based on the timestamp encoded in their filename. |
-|logging.eywa.maxbackups| The maximum number of old log files to retain. |
-|logging.eywa.level| Log level of Eywa's main logger. |
+|indices.host| The Elasticsearch host. | localhost|
+|indices.port| The Elasticsearch port. | 9200 |
+|indices.number_of_shards| The number of shards of time series data. The default value may gave you enough performance already. | 8|
+|indices.number_of_replicas| The number of replicas of time series data. If you are running with micro services separately and you need data redundancy, increase this value. But indexing latency will be introduced.| 0|
+|indices.ttl_enabled| Enable the data retention. | false|
+|indices.ttl| The time series data retention period.| 14 days |
+|database.db_type| The type of database, default: sqlite3.  MySql or Postgres will be supported soon.| sqlite3|
+|database.db_file| The database file for sqlite3. | /var/eywa/eywa.db|
+|logging.eywa.filename| The log filename for Eywa's main logger. | /var/eywa/eywa.log|
+|logging.eywa.maxsize| The maxsize of the main logger. If it goes beyond this size, Eywa will try to rotate it. |1024|
+|logging.eywa.maxage| The number of days to retain old log files based on the timestamp encoded in their filename. |7 days|
+|logging.eywa.maxbackups| The maximum number of old log files to retain. |5|
+|logging.eywa.level| Log level of Eywa's main logger. |info|
 |logging.eywa.buffer_size| Buffer size of Eywa's main logger. Before it's filled, logs won't be flushed to disk. |
 |logging.indices.filename| The log filename for Eywa's indexing logger. |
 |logging.indices.maxsize| The maxsize of the indexing logger. If it goes beyond this size, Eywa will try to rotate it. |
