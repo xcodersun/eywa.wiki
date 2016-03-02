@@ -19,18 +19,17 @@ curl -XPOST -H "AccessToken: abcdefg" "http://localhost:8081/channels/<channel_i
   "temperature": 74.2
 }'
 ```
-We assume you have already read the example [channel definition](https://github.com/vivowares/eywa/wiki/Basic-Concepts#channel).
+We assume you have already read the example [channel definition](https://github.com/vivowares/eywa/wiki/Basic-Concepts#channel). And you can see that tag values are appended in the url params. Field values are provided in json format.
 
 #### via Websocket
 
-To set up the connection, make a websocket *GET* request. the url would be:
+To set up the connection, make a websocket *GET* request like this:
 
 ```bash
-GET -H "AccessToken: abcdefg" "https://localhost:8081/ws/channels/<channel_id>/devices/<device_id>?building=west-1&floor=3&room=1102&room_type=luxry"
+GET -H "AccessToken: abcdefg" "http://localhost:8081/ws/channels/<channel_id>/devices/<device_id>?building=west-1&floor=3&room=1102&room_type=luxry"
 ```
 
-After that in the ongoing communication, the client won't need to send tag values anymore. All ongoing field data will tagged automatically. Although they can still be overridden within the message body.
-
+Similar to HTTP requests, tags are recommended to be appended in the url. This way any data you are sending to Eywa from onwards will be tagged automatically, unless you want to override them with in the message body.
 
 ##### Message Types for websocket communication
 
