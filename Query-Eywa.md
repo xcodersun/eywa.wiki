@@ -32,8 +32,9 @@ For better understanding, let's take a look some example data.
 |1452298646000  |120 | china |  kenny   | cloudy   | 0   |
 |1452298866000  |null| china |  mike    | sunny    | 5   |
 
-### Some Basic Syntax
-***
+Basic Syntax
+-----------------
+
 #### Time Range Expression
 
 All timestamps are **unix milliseconds from epoch**.
