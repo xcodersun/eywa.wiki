@@ -39,20 +39,20 @@ Here is a table of configs for Eywa:
 |database.db_type| The type of database, default: sqlite3.  MySql or Postgres will be supported soon.| sqlite3|
 |database.db_file| The database file for sqlite3. | /var/eywa/eywa.db|
 |logging.eywa.filename| The log filename for Eywa's main logger. | /var/eywa/eywa.log|
-|logging.eywa.maxsize| The maxsize of the main logger. If it goes beyond this size, Eywa will try to rotate it. |1024|
+|logging.eywa.maxsize| The maxsize of the main logger. If it goes beyond this size, Eywa will try to rotate it. |1 GB|
 |logging.eywa.maxage| The number of days to retain old log files based on the timestamp encoded in their filename. |7 days|
-|logging.eywa.maxbackups| The maximum number of old log files to retain. |5|
+|logging.eywa.maxbackups| The maximum number of old log files to retain. |5 files|
 |logging.eywa.level| Log level of Eywa's main logger. |info|
-|logging.eywa.buffer_size| Buffer size of Eywa's main logger. Before it's filled, logs won't be flushed to disk. |
-|logging.indices.filename| The log filename for Eywa's indexing logger. |
-|logging.indices.maxsize| The maxsize of the indexing logger. If it goes beyond this size, Eywa will try to rotate it. |
-|logging.indices.maxage| The number of days to retain old log files based on the timestamp encoded in their filename. |
-|logging.indices.maxbackups| The maximum number of old log files to retain. |
-|logging.indices.level| Log level of Eywa's indexing logger. |
-|logging.indices.buffer_size| Buffer size of Eywa's indexing logger. Before it's filled, logs won't be flushed to disk. |
-|logging.database.filename| The log filename for Eywa's database logger. |
-|logging.database.maxsize| The maxsize of the database logger. If it goes beyond this size, Eywa will try to rotate it. |
-|logging.database.maxage| The number of days to retain old log files based on the timestamp encoded in their filename. |
-|logging.database.maxbackups| The maximum number of old log files to retain. |
-|logging.database.level| Log level of Eywa's database logger. |
-|logging.database.buffer_size| Buffer size of Eywa's database logger. Before it's filled, logs won't be flushed to disk. |
+|logging.eywa.buffer_size| Buffer size of Eywa's main logger. Before it's filled, logs won't be flushed to disk. |512 lines|
+|logging.indices.filename| The log filename for Eywa's indexing logger. |/var/eywa/indices.log|
+|logging.indices.maxsize| The maxsize of the indexing logger. If it goes beyond this size, Eywa will try to rotate it. |1 GB|
+|logging.indices.maxage| The number of days to retain old log files based on the timestamp encoded in their filename. |7 days|
+|logging.indices.maxbackups| The maximum number of old log files to retain. |5 files|
+|logging.indices.level| Log level of Eywa's indexing logger. |warn|
+|logging.indices.buffer_size| Buffer size of Eywa's indexing logger. Before it's filled, logs won't be flushed to disk. |512 lines|
+|logging.database.filename| The log filename for Eywa's database logger. |/var/eywa/db.log|
+|logging.database.maxsize| The maxsize of the database logger. If it goes beyond this size, Eywa will try to rotate it. |1 GB|
+|logging.database.maxage| The number of days to retain old log files based on the timestamp encoded in their filename. |7 days|
+|logging.database.maxbackups| The maximum number of old log files to retain. |5 files|
+|logging.database.level| Log level of Eywa's database logger. |warn|
+|logging.database.buffer_size| Buffer size of Eywa's database logger. Before it's filled, logs won't be flushed to disk. |512 lines|
