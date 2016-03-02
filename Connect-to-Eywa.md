@@ -50,13 +50,13 @@ Response: 4
 1|<message_id>|{"brightness":5,"cooler":true}
 ```
 
-*message id is used to identify each individual message on server side. A recommended message_id can simply be the timestamp from epoch.*
+**message_id** is used to identify each individual message on server side. A recommended message_id can simply be the timestamp from epoch.
 
 #### Request & Response
 > A *Request* message is used for server to send synchronous control message to the client, expecting the client to send back a *Response* message. A typical *Request* message could be something like:
 
 ```bash
-2| 1456959587000|{"cooler":true}
+2|1456959587000|{"cooler":true}
 ```
 
 This message is telling the client to turn on the cooler. To respond back to server, a client should send back a *Response* message:
@@ -65,13 +65,6 @@ This message is telling the client to turn on the cooler. To respond back to ser
 4|1456959587000|{"cooler":true","status": "success","message":""}
 ```
 
-As you can see, the message_id responded back to server has to be the same as what the client receives. This is because that Eywa uses this message id to keep track of synchronous messages.
+As you can see, the message_id responded back to server has to be the same as what the client receives. This is because that Eywa uses this message_id to keep track of synchronous messages.
 
-The response message can be basically anything in what ever format: telling the error, or the success, or even more information. As long as they are understood by the requester.
-
-
-### Pinging the Server
-
-> While websocket keeps connection open, the client does need to Ping the server periodically. See `connections.expiry` in [detailed configuration](https://github.com/vivowares/octopus/wiki/Configurations#details).
-
-> A websocket Ping message is a standard PingMessage type defined in [RFC 6455](https://tools.ietf.org/html/rfc6455) and the server will response back a PongMessage with plain text data indicating the milliseconds from epoch. Just to help the client to adjust its clock. You can discard that if you don't feel it is needed.
+The response message can be basically anything in whatever format: telling the error, or the success, or even more information. As long as they are understood by the requester.
