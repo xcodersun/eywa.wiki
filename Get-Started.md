@@ -69,7 +69,7 @@ Now you have eywa installed. However, to start the service, you have to provide 
 
 Detailed configurations can be found in section [Configuration Details](https://github.com/vivowares/eywa/wiki/Configuration-Details). And there is an [example file](https://github.com/vivowares/eywa/blob/master/configs/eywa.example.yml) which should be able to get you started. Simply copy it form there. **Make sure you have the right permission on all the paths mentioned in that config, and you are connecting the right Elasticsearch endpoint**.
 
-Finally, after hitting this command, you will be good to go:
+Finally, after entering this command, you will be good to go:
 
 ```bash
   export EYWA_HOME=$(dirname $(which eywa)); eywa migrate && eywa setup_es; eywa serve
