@@ -29,7 +29,7 @@ What this means is that you defined a channel for monitoring hotel rooms, give i
 
 #### name
 
-The name of a channel should be unique, it doesn't make sense to have two channels share the same name but with different definitions. The name of a channel is usually for better data visualization.
+The name of a channel should be unique, it doesn't make sense to have two channels share the same name but with different definitions. And this name is usually for better data visualization.
 
 #### fields 
 
