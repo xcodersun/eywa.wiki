@@ -33,6 +33,13 @@ GET -H "AccessToken: abcdefg" "http://localhost:8081/ws/channels/<channel_id>/de
 
 Similar to HTTP requests, tags are recommended to be appended in the url. This way any data you are sending to Eywa from onwards will be tagged automatically, unless you want to override them with in the message body.
 
+### Pinging the Server
+
+> While websocket keeps connection open, the client does need to Ping the server periodically. See `connections.expiry` in [detailed configuration](https://github.com/vivowares/octopus/wiki/Configurations#details).
+
+> A websocket Ping message is a standard PingMessage type defined in [RFC 6455](https://tools.ietf.org/html/rfc6455) and the server will response back a PongMessage with plain text data indicating the milliseconds from epoch. Just to help the client to adjust its clock. You can discard that if you don't feel it is needed.
+
+
 ### Message Types
 
 There are 3 major types of messages supported so far:
