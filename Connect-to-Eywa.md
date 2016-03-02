@@ -49,23 +49,25 @@ Response: 4
 ```bash
 1|<message_id>|{"brightness":5,"cooler":true}
 ```
-*Note <message id> is used to identify each individual message and not particularly useful in this case. A general idea of this message_id can be just the timestamp from epoch.*
 
-#### SyncRequestMessage & ResponseMessage
-> SyncRequestMessage is used for server to send synchronous control message to the client. The message format **received** by client will be something like:
+*message id is used to identify each individual message on server side. A recommended message_id can simply be the timestamp from epoch.*
 
-```bash
-2|12345|{"cooler":true}
-```
-
-This message is telling the client to turn on the cooler. And to respond back to server, a client should send back: ResponseMessage
+#### Request & Response
+> A *Request* message is used for server to send synchronous control message to the client, expecting the client to send back a *Response* message. A typical *Request* message could be something like:
 
 ```bash
-4|12345|{"cooler":false, "error": "powered off"}
+2| 1456959587000|{"cooler":true}
 ```
-*Note the message id responded back to server is the same as what the client receives. This is because that Octopus uses this message id to keep track of synchronous messages.*
 
-*The response message can be basically anything in what ever format: telling the error, or the success, or even more information. As long as they are understood by the requester.*
+This message is telling the client to turn on the cooler. To respond back to server, a client should send back a *Response* message:
+
+```bash
+4|1456959587000|{"cooler":true","status": "success","message":""}
+```
+
+As you can see, the message_id responded back to server has to be the same as what the client receives. This is because that Eywa uses this message id to keep track of synchronous messages.
+
+The response message can be basically anything in what ever format: telling the error, or the success, or even more information. As long as they are understood by the requester.
 
 
 ### Pinging the Server
