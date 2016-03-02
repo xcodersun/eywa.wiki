@@ -14,7 +14,7 @@ Table of Contents
 * [Connect to Eywa](https://github.com/vivowares/eywa/wiki/Connect-to-Eywa)
   * [via HTTP](https://github.com/vivowares/eywa/wiki/Connect-to-Eywa#via-http)
   * [via WebSocket](https://github.com/vivowares/eywa/wiki/Connect-to-Eywa#via-websocket)
-    * [Ping the Server](https://github.com/vivowares/eywa/wiki/Connect-to-Eywa#pinging-the-server)
+    * [Pinging the Server](https://github.com/vivowares/eywa/wiki/Connect-to-Eywa#pinging-the-server)
     * [Message Types](https://github.com/vivowares/eywa/wiki/Connect-to-Eywa#message-types)
 * [Query Eywa](https://github.com/vivowares/eywa/wiki/Query-Eywa)
 * [Performance]()
