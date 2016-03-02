@@ -12,7 +12,7 @@ Run with Docker
 
 This [tutorial](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-getting-started) provides detailed instructions on how to install docker on ubuntu. For more instructions about other platforms, please hit Docker's [official website](https://www.docker.com/)
 
-* Running the container
+* Running the container, with default minimal setup
 
 ```bash
   docker run -d -p 8080:8080 -p 8081:8081 -e "ES_HEAP_SIZE=512m" -v /var/elasticsearch:/var/elasticsearch -v /var/eywa:/var/eywa vivowares/eywa:latest
