@@ -72,7 +72,7 @@ Detailed configurations can be found in section [Configuration Details](https://
 Finally, after entering this command, you will be good to go:
 
 ```bash
-  export EYWA_HOME=$(dirname $(which eywa)); eywa migrate && eywa setup_es && eywa serve
+  export EYWA_HOME=$(dirname $(which eywa)); eywa migrate && eywa setup_es && eywa serve &
 ```
 
 Now Eywa should be serving at port 8080 and 8081. Hoo~
