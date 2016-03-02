@@ -48,7 +48,7 @@ For information about how to config Elasticsearch, you should be able to find th
 
 * Install go1.5.1
 
-We suggest to use [gvm](https://github.com/moovweb/gvm) to manage golang versions and your $GOPATH. While there is a known issue during installing go1.5.1 with $GOROOT setting, following is the solution can help get you through. Please refer to [this issue](https://github.com/moovweb/gvm/issues/155) for more details.
+We suggest to use [gvm](https://github.com/moovweb/gvm) to manage golang versions and your $GOPATH. While there is a known issue during installing go1.5.1 with $GOROOT setting, following this solution can help get you through. Please refer to [this issue](https://github.com/moovweb/gvm/issues/155) for more details.
 
 ```bash
   gvm install go1.4
