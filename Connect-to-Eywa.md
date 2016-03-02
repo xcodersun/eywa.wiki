@@ -31,7 +31,9 @@ GET -H "AccessToken: abcdefg" "http://localhost:8081/ws/channels/<channel_id>/de
 
 Similar to HTTP requests, tags are recommended to be appended in the url. This way any data you are sending to Eywa from onwards will be tagged automatically, unless you want to override them with in the message body.
 
-##### Message Types for websocket communication
+##### Message Types
+
+There are 3 major types of messages supported so far:
 
 ```yaml
 AsyncRequestMessage: 1
