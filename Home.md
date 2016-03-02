@@ -16,8 +16,6 @@ Table of Contents
   * [via WebSocket](https://github.com/vivowares/eywa/wiki/Connect-to-Eywa#via-websocket)
     * [Ping the Server](https://github.com/vivowares/eywa/wiki/Connect-to-Eywa#pinging-the-server)
     * [Message Types](https://github.com/vivowares/eywa/wiki/Connect-to-Eywa#message-types)
-      * [Send](https://github.com/vivowares/eywa/wiki/Connect-to-Eywa#send)
-      * [Request & Response](https://github.com/vivowares/eywa/wiki/Connect-to-Eywa#request--response)
 * [Query Eywa](https://github.com/vivowares/eywa/wiki/Query-Eywa)
 * [Performance]()
 * [Road Map]()
