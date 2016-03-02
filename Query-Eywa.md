@@ -203,16 +203,10 @@ GET /channels/1/raw?tags=reporter:eq:mike&time_range=1449436224077:1449436235379
 **response**
 
 ```json
-{
-  "depth": [
-    { "timestamp": 1449456219387, "value": 153 },
-    { "timestamp": 1449456218385, "value": 143 },
-    { "timestamp": 1449456217385, "value": 167 }
-  ],
-  "width": [
-    { "timestamp": 1449456219387, "value": 10 },
-    { "timestamp": 1449456218385, "value": 9 },
-    { "timestamp": 1449456217385, "value": 4 }
-  ]
-}
+{"timestamp": 1452296278000, "depth": 153, "location": "china", "reporter": "mike", "weather": "sunny", "width": 1}
+{"timestamp": 1452296505000, "depth": 112, "location": "china", "reporter": "mike", "weather": "sunny", "width": 5}
+{"timestamp": 1452297679000, "depth": 143, "location": "us", "reporter": "mike", "weather": "cloudy", "width": 9}
+{"timestamp": 1452298125000, "depth": 153, "location": "us", "reporter": "mike", "weather": "sunny", "width": 10}
+{"timestamp": 1452298222000, "depth": 135, "location": "us", "reporter": "mike", "weather": "sunny", "width": 3}
+{"timestamp": 1452298866000, "depth": null, "location": "china", "reporter": "mike", "weather": "sunny", "width": 5}
 ```
