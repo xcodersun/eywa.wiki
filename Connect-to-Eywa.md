@@ -3,7 +3,8 @@ Devices or basically anything that talks websocket or http should be able to con
 
 After defining your channel, you can use either websocket or make individual http requests to Eywa.
 
-#### via HTTP
+via HTTP
+--------
 
 By using http requests, devices can only upload data, while websocket connection enables the control of devices. 
 
@@ -21,7 +22,8 @@ curl -XPOST -H "AccessToken: abcdefg" "http://localhost:8081/channels/<channel_i
 ```
 We assume you have already read the example [channel definition](https://github.com/vivowares/eywa/wiki/Basic-Concepts#channel). And you can see that tag values are appended in the url params. Field values are provided in json format.
 
-#### via Websocket
+via Websocket
+-------------
 
 To set up the connection, make a websocket *GET* request like this:
 
@@ -31,18 +33,18 @@ GET -H "AccessToken: abcdefg" "http://localhost:8081/ws/channels/<channel_id>/de
 
 Similar to HTTP requests, tags are recommended to be appended in the url. This way any data you are sending to Eywa from onwards will be tagged automatically, unless you want to override them with in the message body.
 
-##### Message Types
+### Message Types
 
 There are 3 major types of messages supported so far:
 
 ```yaml
-AsyncRequestMessage: 1
-SyncRequestMessage:  2
-ResponseMessage:     4
+Send:     1
+Request:  2
+Response: 4
 ```
 
-#### AsyncRequestMessage
-> To upload metrics to server, you will pick AsyncRequestMessage. A typical data format would be:
+#### Send
+> To upload metrics to server, you will pick *Send* message. A typical data format would be:
 
 ```bash
 1|<message_id>|{"brightness":5,"cooler":true}
