@@ -1,4 +1,4 @@
-Eywa currently uses [sqlite3](https://www.sqlite.org/) as database store, while all the indices are stored in [Elasticsearch](https://www.elastic.co/products/elasticsearch). So to install Eywa, you can either [Run with Docker](https://github.com/vivowares/eywa/wiki/Get-Started#run-with-docker) or [Install different components separately](https://github.com/vivowares/eywa/wiki/Get-Started#install-different-components-separately).
+Eywa currently uses [sqlite3](https://www.sqlite.org/) as database store, while all the indices are stored in [Elasticsearch](https://www.elastic.co/products/elasticsearch). So to install Eywa, you can either [Run with Docker](https://github.com/vivowares/eywa/wiki/Get-Started#run-with-docker), which bundles everything in one image ready to use, or [Install different components separately](https://github.com/vivowares/eywa/wiki/Get-Started#install-different-components-separately).
 
 Prerequisites
 -------------
