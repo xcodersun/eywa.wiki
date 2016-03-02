@@ -1,4 +1,8 @@
-Eywa looks at `/etc/eywa/eywa.yml` for configurations by default. You can pass any file location you want by appending `-conf=<your file location>` at the time of starting your service.
+Eywa looks at `/etc/eywa/eywa.yml` for configurations by default. You can pass any file location you want by appending `-conf=<your file location>` at the time of starting your service:
+
+```bash
+  eywa serve -conf="my/file/location" &
+```
 
 Here is a table of configs for Eywa:
 
