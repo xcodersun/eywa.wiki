@@ -67,7 +67,7 @@ We suggest to use [gvm](https://github.com/moovweb/gvm) to manage golang version
 
 Now you have eywa installed. However, to start the service, you have to provide a configuration file at default location, `/etc/eywa/eywa.yml`.  
 
-Detailed configurations can be found in section [Configuration Details](https://github.com/vivowares/eywa/wiki/Configuration-Details). And this example config file should have pretty good default values already. Simply copy it form there. **Make sure you have the right permission on all the paths mentioned in that config, and you are connecting the right Elasticsearch endpoint**.
+Detailed configurations can be found in section [Configuration Details](https://github.com/vivowares/eywa/wiki/Configuration-Details). And there is an [example file](https://github.com/vivowares/eywa/blob/master/configs/eywa.example.yml) which should be able to get you started. Simply copy it form there. **Make sure you have the right permission on all the paths mentioned in that config, and you are connecting the right Elasticsearch endpoint**.
 
 Finally, after hitting this command, you will be good to go:
 
