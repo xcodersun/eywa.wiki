@@ -3,11 +3,11 @@ This page describes the simple query interfaces to achieve that goal.
 
 For better understanding, let's take a look some example data.
 
-> Channel: water_level
+Channel: water_level
 
-> Tags: location, reporter, weather
+Tags: location, reporter, weather
 
-> Fields: depth, width
+Fields: depth, width
 
 |timestamp|depth|location|reporter|weather|width|
 |----|-----|--------|--------|-------|-----|
