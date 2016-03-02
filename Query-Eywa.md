@@ -3,11 +3,20 @@ This page describes the simple query interfaces to achieve that goal.
 
 For better understanding, let's take a look some example data.
 
-Channel: water_level
+*Channel Definition*
 
-Tags: location, reporter, weather
+```json
+{
+  "name": "water level",
+  "fields": {
+    "depth": "int",
+    "width": "int"
+  },
+  "tags": ["location", "reporter", "weather"]
+}
+```
 
-Fields: depth, width
+*Sample Data*
 
 |timestamp|depth|location|reporter|weather|width|
 |----|-----|--------|--------|-------|-----|
