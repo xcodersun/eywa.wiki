@@ -1,4 +1,4 @@
-Devices or basically anything that talks websocket or http should be able to connect to Octopus. But before that, you should define your channel, so that Octopus can be aware of what kind of device it is and also make basic authentication achievable. Please check here for basic concept of [**channels**](https://github.com/vivowares/octopus/wiki/Basic-Concepts#channel).
+Devices or basically anything that talks websocket or http should be able to connect to Eywa. But before that, you should define your channel, so that Eywa can be aware of what kind of device it is and also make basic authentication achievable. Please check here for basic concept of [**channels**](https://github.com/vivowares/eywa/wiki/Basic-Concepts#channel).
 
 > After defining your channel, you can use either websocket or make individual http requests to Octopus.
 
