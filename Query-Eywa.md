@@ -132,7 +132,7 @@ GET /channels/<channel_id>/series?field=<field>&tags=<tagging expression>&summar
 **example**
 
 ```
-GET /channels/1/series?field=depth&tags=reporter:eq:yang&summary_type=avg&time_range=1449436224077:1449436235379&time_interval=1s
+GET /channels/1/series?field=depth&tags=reporter:eq:mike&summary_type=avg&time_range=1449436224077:1449436235379&time_interval=1s
 ```
 
 **response**
@@ -155,7 +155,8 @@ GET /channels/1/series?field=depth&tags=reporter:eq:yang&summary_type=avg&time_r
 The timestamp returned in response is always unix milliseconds from epoch too.
 
 
-#### Query for Raw Data
+Query for Raw Data
+------------------
 
 This is usually for testing purposes, or data exporting.
 
@@ -176,7 +177,7 @@ GET /channels/<channel_id>/raw?fields=<fields>&tags=<tagging expression>&time_ra
 **example**
 
 ```
-GET /channels/1/raw?fields=depth,width&tags=reporter:eq:yang&time_range=1449436224077:1449436235379&order=desc&limit=3&offset=3
+GET /channels/1/raw?fields=depth,width&tags=reporter:eq:mike&time_range=1449436224077:1449436235379&order=desc&limit=3&offset=3
 ```
 
 **response**
