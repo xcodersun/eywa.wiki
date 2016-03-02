@@ -25,11 +25,11 @@ Here is a table of configs for Eywa:
 |websocket_connections.request_queue_size| Each websocket connection can queue up some requests. Increasing this size if you have bursts of requests going into one single connection and that connection won't be able to consume quickly. Any request that gets backlogged beyond this size, will be dropped and returned as failure. |8|
 |websocket_connections.timeouts.write| If the request to the client takes more than this value, connection will be considered dead. | 4 seconds| 
 |websocket_connections.timeouts.read| Websocket clients need to regularly Ping Eywa in order to keep the connection alive. Tune this parameter if your client pings less often than per 5 min. | 5 minutes |
-|websocket_connections.timeouts.request| If the requests are not sent successfully within this value, request will be considered failure. The cause can either be connection slowness or too many requests are queued up. Connection won't be considered dead as oppose to `websocket_connections.timeouts.write`. |
-|websocket_connections.timeouts.response| For some requests that require clients' response, the requester wait for this amount of time. Increase it if you know you local network is slow. |
-|websocket_connections.buffer_sizes.read| The buffer size for reading from the client. |
-|websocket_connections.buffer_sizes.write| The buffer size for writing to the client. |
-|indices.disable| Turn this on if you don't want to index your data. Defaults to false. |
+|websocket_connections.timeouts.request| If the requests are not sent successfully within this value, request will be considered failure. The cause can either be connection slowness or too many requests are queued up. Connection won't be considered dead as oppose to `websocket_connections.timeouts.write`. | 4 seconds|
+|websocket_connections.timeouts.response| For some requests that require clients' response, the requester waits for this amount of time. Increase it if you know you local network is slow. | 16 seconds|
+|websocket_connections.buffer_sizes.read| The buffer size for reading from the client. | 1024 bytes |
+|websocket_connections.buffer_sizes.write| The buffer size for writing to the client. | 1024 bytes | 
+|indices.disable| Turn this on if you don't want to index your data.  | false |
 |indices.host| The Elasticsearch host. |
 |indices.port| The Elasticsearch port. |
 |indices.number_of_shards| The number of shards of time series data. The default value may gave you enough performance already. |
