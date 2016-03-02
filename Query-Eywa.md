@@ -69,7 +69,7 @@ tags=location:eq:china,reporter:eq:kenny
 
 Multiple expressions are comma separated.
 
-#### Supported Summary Type
+#### Supported Summary Types
 
 avg, min, max, sum, last
 
