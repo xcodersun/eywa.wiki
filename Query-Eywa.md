@@ -21,16 +21,16 @@ For better understanding, let's take a look some example data.
 |timestamp|depth|location|reporter|weather|width|
 |----|-----|--------|--------|-------|-----|
 |1452296409000   |130 | us    |  kenny   | sunny    | 6   |
-|1452296278000   |153 | china |  yang    | sunny    | 1   |
-|1452296505000   |112 | china |  yang    | sunny    | 5   |
+|1452296278000   |153 | china |  mike    | sunny    | 1   |
+|1452296505000   |112 | china |  mike    | sunny    | 5   |
 |1452297212000  |167 | us    |  kenny   | cloudy    | 4   |
 |1452297385000  |109 | china |  kenny   | cloudy   | 8   |
-|1452297679000  |143 | us    |  yang    | cloud    | 9   |
-|1452298125000  |153 | us    |  yang    | sunny    | 10  |
+|1452297679000  |143 | us    |  mike   | cloud    | 9   |
+|1452298125000  |153 | us    |  mike    | sunny    | 10  |
 |1452298259000  |155 | china |  kenny   | sunny    | 3   |
-|1452298222000  |135 | us    |  yang    | sunny    | 3   |
+|1452298222000  |135 | us    |  mike    | sunny    | 3   |
 |1452298646000  |120 | china |  kenny   | cloudy   | 0   |
-|1452298866000  |null| china |  yang    | sunny    | 5   |
+|1452298866000  |null| china |  mike    | sunny    | 5   |
 
 ### Some Basic Syntax
 ***
