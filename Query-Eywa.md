@@ -73,7 +73,9 @@ Multiple expressions are comma separated.
 
 avg, min, max, sum, last
 
-#### Query for Field Value
+
+Query for Field Value
+---------------------
 
 This is used to query for a single value matching all the expressions, applied with summary_type.
 
