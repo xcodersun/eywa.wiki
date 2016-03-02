@@ -5,22 +5,21 @@ After defining your channel, you can use either websocket or make individual htt
 
 #### via HTTP
 
-By using http requests, devices can only upload data, while with websocket connections enables controlling of the devices. 
+By using http requests, devices can only upload data, while websocket connection enables the control of devices. 
 
 A typical RESTful http request would be:
 
 ```bash
-curl -XPOST -H "AccessToken: abcdefg" "https://localhost:8081/channels/<channel_id>/devices/<device_id>?building=west-1&floor=3&room=1102&room_type=luxry" -d '{
+curl -XPOST -H "AccessToken: abcdefg" "http://localhost:8081/channels/<channel_id>/devices/<device_id>/upload?building=west-1&floor=3&room=1102&room_type=luxry" -d '{
   "brightness": 5,
   "cooler": true,
-  "humidity": 75.4,
-  "noise": 35,
+  "humidity": 75,
+  "noise": 35.7,
   "pm2_5": 45,
   "temperature": 74.2
 }'
 ```
-We are assuming you have already read the example [channel definition](https://github.com/vivowares/octopus/wiki/Basic-Concepts#channel).
-Since this channel was defined with a `indexer` as message handler. The data will be indexed and queryable almost instantly.
+We assume you have already read the example [channel definition](https://github.com/vivowares/eywa/wiki/Basic-Concepts#channel).
 
 #### via Websocket
 
