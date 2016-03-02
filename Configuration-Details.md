@@ -17,13 +17,12 @@ Here is a table of configs for Eywa:
 |security.dashboard.token_expiry| Settings for token to expire. | 24 hours|
 |security.dashboard.aes.key| AES key for encrypting auth tokens. You need to change it to 16 bytes string. |abcdefg123456789 |
 |security.dashboard.aes.iv| AES iv for pairing with AES key. You need to change it to 16 bytes string. | 123456789abcdefg|
-|security.ssl.certfile| Location of SSL certificate file. Leave it blank if you don't have. |
-|security.ssl.keyfile| Location of SSL key file. Leave it blank if you don't have. |
-|websocket_connections.registry| Registry which stores the information about the connections. So far we only support in-memory registry. Redis, Dynamo, or Other key-value stores will be supported soon. |
-|websocket_connections.nshards| Number of shards that tracks websocket connections. Tune this with respect to number of your cpu cores. Suggested value is from 2 x nproc to 3 x nproc. |
-|websocket_connections.init_shard_size| Initial size of each shard. Increase this if you have more than 10k devices to get connected at the time of starting Eywa. |
-|websocket_connections.request_queue_size| Each websocket connections can queue up some requests. Increase this size if you have bursts of requests going into one single connection and that connection won't be able to consume quickly. Any request that gets backlogged beyond this size, will be dropped and returned as failure. |
-|websocket_connections.expiry| Websocket clients need to regularly Ping Eywa in order to keep the connection alive. Tune this parameter if your client is Pinged less often than per 5 min. |
+|security.ssl.certfile| Location of SSL certificate file. Leave it blank if you don't want to use SSL. |
+|security.ssl.keyfile| Location of SSL key file. Leave it blank if you don't want to use SSL. |
+|websocket_connections.registry| Registry which stores the information about the connections. So far we only support in-memory registry. Redis, Dynamo, or Other key-value stores will be supported soon. | memory |
+|websocket_connections.nshards| Number of shards that tracks websocket connections. Tune this with respect to number of your cpu cores. Suggested value is from 2 x nproc to 3 x nproc. | 8|
+|websocket_connections.init_shard_size| Initial size of each shard. Increase this if you have more than 10k devices to get connected at the time of starting Eywa. | 1024|
+|websocket_connections.request_queue_size| Each websocket connection can queue up some requests. Increasing this size if you have bursts of requests going into one single connection and that connection won't be able to consume quickly. Any request that gets backlogged beyond this size, will be dropped and returned as failure. |8|
 |websocket_connections.timeouts.write| If the request to the client takes more than this value, connection will be considered dead. |
 |websocket_connections.timeouts.read| Alias to `websocket_connections.expiry`. |
 |websocket_connections.timeouts.request| If the requests are not sent successfully within this value, request will be considered failure. The cause can either be connection slowness or too many requests are queued up. Connection won't be considered dead as oppose to `websocket_connections.timeouts.write`. |
