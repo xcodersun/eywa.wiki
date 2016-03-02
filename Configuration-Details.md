@@ -6,9 +6,8 @@ Eywa looks at `/etc/eywa/eywa.yml` for configurations by default. You can pass a
 
 Here is a table of configs for Eywa:
 
-| name        | description  |
-| :------------- |:-------------|
-|auto_reload| Periodically reload configs, set to 0s means do not reload. |
+| name        | description  | defaults |
+| :------------- |:-------------| ------: |
 |service.host| Host name that Eywa will be binding to. |
 |service.api_port| API port that Eywa will be listening to. |
 |service.device_port| Device port that Eywa will be accepting connections from. |
