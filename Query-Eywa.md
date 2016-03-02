@@ -164,6 +164,7 @@ This is usually for testing purposes, or data exporting. And there are two modes
 
 `nop=false` returns the raw data your devices have sent to the server. 
 
+#### nop=true
 **request**
 
 ```
@@ -182,4 +183,36 @@ GET /channels/1/raw?tags=reporter:eq:mike&time_range=1449436224077:1449436235379
 
 ```json
 { "size": "1.23mb" }
+```
+
+#### nop=false
+**request**
+
+```
+GET /channels/<channel_id>/raw?tags=<tagging expression>&time_range=<time_range expression>&nop=false
+```
+
+`time_range` is required while `tags` is optional.
+
+**example**
+
+```
+GET /channels/1/raw?tags=reporter:eq:mike&time_range=1449436224077:1449436235379&nop=false
+```
+
+**response**
+
+```json
+{
+  "depth": [
+    { "timestamp": 1449456219387, "value": 153 },
+    { "timestamp": 1449456218385, "value": 143 },
+    { "timestamp": 1449456217385, "value": 167 }
+  ],
+  "width": [
+    { "timestamp": 1449456219387, "value": 10 },
+    { "timestamp": 1449456218385, "value": 9 },
+    { "timestamp": 1449456217385, "value": 4 }
+  ]
+}
 ```
