@@ -158,41 +158,28 @@ The timestamp returned in response is always unix milliseconds from epoch too.
 Query for Raw Data
 ------------------
 
-This is usually for testing purposes, or data exporting.
+This is usually for testing purposes, or data exporting. And there are two modes of this query: `nop=true` or `nop=false`
+
+`nop=true` simply returns the approximate size of the raw data. We don't recommend to export all the data at one time, since it will potentially choke the entire service. By doing *nop* query you can get some idea about your data size, and shrink the time_range to reduce it if it's too large. `nop=true` is also the default mode.
+
+`nop=false` returns the raw data your devices have sent to the server. 
 
 **request**
 
 ```
-GET /channels/<channel_id>/raw?fields=<fields>&tags=<tagging expression>&time_range=<time_range expression>
+GET /channels/<channel_id>/raw?tags=<tagging expression>&time_range=<time_range expression>&nop=true
 ```
 
-`fields` and `time_range` are required.
-
-`tags`, `order`, `limit` and `offset` are optional.
-
-`summary_type`, and `time_interval` are omitted.
-
-`fields` can include multiple fields to be returned at a time, use `*` to return all fields.
+`time_range` is required while `tags` is optional.
 
 **example**
 
 ```
-GET /channels/1/raw?fields=depth,width&tags=reporter:eq:mike&time_range=1449436224077:1449436235379&order=desc&limit=3&offset=3
+GET /channels/1/raw?tags=reporter:eq:mike&time_range=1449436224077:1449436235379&nop=true
 ```
 
 **response**
 
 ```json
-{
-  "depth": [
-    { "timestamp": 1449456219387, "value": 153 },
-    { "timestamp": 1449456218385, "value": 143 },
-    { "timestamp": 1449456217385, "value": 167 }
-  ],
-  "width": [
-    { "timestamp": 1449456219387, "value": 10 },
-    { "timestamp": 1449456218385, "value": 9 },
-    { "timestamp": 1449456217385, "value": 4 }
-  ]
-}
+{ "size": "1.23mb" }
 ```
