@@ -94,7 +94,7 @@ GET /channels/<channel_id>/value?field=<field>&tags=<tagging expression>&summary
 **example**
 
 ```bash
-GET /channels/1/query?field=depth&tags=reporter:eq:yang&summary_type=avg&time_range=1449436224077:
+GET /channels/1/value?field=depth&tags=reporter:eq:mike&summary_type=avg&time_range=1449436224077:
 ```
 
 **response**
@@ -103,10 +103,10 @@ GET /channels/1/query?field=depth&tags=reporter:eq:yang&summary_type=avg&time_ra
 { "value" : 12.5 }
 ```
 
-For querying gauges,
+Specifically, for querying gauges,
 
 ```bash
-GET /channels/1/query?field=depth&tags=reporter:eq:yang&summary_type=last
+GET /channels/1/value?field=depth&tags=reporter:eq:mike&summary_type=last
 ```
 **response**
 
@@ -114,7 +114,8 @@ GET /channels/1/query?field=depth&tags=reporter:eq:yang&summary_type=last
 { "value" : 17.6 }
 ```
 
-###*Query for Time Series*
+Query for Time Series
+---------------------
 
 This is used to query for a series of timestamped values with applied summaries in each interval.
 
