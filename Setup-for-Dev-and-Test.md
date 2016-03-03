@@ -13,6 +13,7 @@
     export GOROOT_BOOTSTRAP=$GOROOT
     gvm install go1.5.1
     gvm use go1.5.1 --default
+    gvm uninstall go1.4
 ```
    
 ### Download the project repo
