@@ -18,3 +18,15 @@ Please refer to [Configuration Details](https://github.com/vivowares/eywa/wiki/C
 
 Use SSL
 -------
+To protect your data and if you are not running everything behind your firewall. *You will always want to use SSL.* To do so, you need to have your own SSL certificate. You can either buy the certificate from agents or create your own.
+
+To create your own certificate, you can follow [this instruction](https://support.rackspace.com/how-to/generate-a-csr-with-openssl/).
+
+Once you have your certificate ready, simply put them on your server and mention both of your `cert` file and `key` file in your config.
+
+```yaml
+  security:
+    ssl:
+      certfile:  <path/to/cert/file>
+      keyfile:   <path/to/key/file>
+```
