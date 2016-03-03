@@ -21,8 +21,9 @@
 Clone the repository to your src tree of your $GOPATH
 
 ```
-	mkdir -p $GOPATH/src/github.com/vivowares
-	git clone git@github.com:vivowares/octopus.git $GOPATH/src/github.com/vivowares/octopus
+  mkdir -p $GOPATH/src/github.com/vivowares
+  cd $GOPATH/src/github.com/vivowares
+  git clone https://github.com/vivowares/eywa.git
 ```
 
 ### Build the project
