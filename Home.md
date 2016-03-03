@@ -25,5 +25,5 @@ Table of Contents
 * [Road Map]()
 * [Setup for Dev/Test](https://github.com/vivowares/eywa/wiki/Setup-for-Dev-and-Test)
 * [FAQ](https://github.com/vivowares/eywa/wiki/FAQ)
-  * [Change Password](https://github.com/vivowares/eywa/wiki/FAQ#change-username-and-password)
+  * [Change Username and Password](https://github.com/vivowares/eywa/wiki/FAQ#change-username-and-password)
   * [Use SSL]()
