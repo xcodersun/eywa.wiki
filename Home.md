@@ -23,7 +23,7 @@ Table of Contents
   * [Query for Raw Data](https://github.com/vivowares/eywa/wiki/Query-Eywa#query-for-raw-data)
 * [Performance]()
 * [Road Map]()
-* [Setup for Dev/Test]()
+* [Setup for Dev/Test](https://github.com/vivowares/eywa/wiki/Setup-for-Dev-and-Test)
 * [FAQ]()
   * [Change Password]()
   * [Use SSL]()
