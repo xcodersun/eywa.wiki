@@ -7,7 +7,7 @@
    We suggest to use [gvm](https://github.com/moovweb/gvm) to manage the golang versions and your GOPATH.
    
    There is a known issue during installing go1.5.1 with GOROOT setting. Following is the solution. Please refer to [this issue](https://github.com/moovweb/gvm/issues/155) for more details.
-```
+```bash
     gvm install go1.4
     gvm use go1.4
     export GOROOT_BOOTSTRAP=$GOROOT
@@ -20,7 +20,7 @@
 
 Clone the repository to your src tree of your $GOPATH
 
-```
+```bash
   mkdir -p $GOPATH/src/github.com/vivowares
   cd $GOPATH/src/github.com/vivowares
   git clone https://github.com/vivowares/eywa.git
@@ -28,85 +28,72 @@ Clone the repository to your src tree of your $GOPATH
 
 ### Build the project
 
-```
-	cd $GOPATH/src/github.com/vivowares/octopus
-	go build -a
-```
-
-### Set OCTOPUS_HOME environment variable
-
-```
-	export OCTOPUS_HOME=$GOPATH/src/github.com/vivowares/octopus
+```bash
+  go build -a
 ```
 
-**Note that `OCTOPUS_HOME` should be absolute path. And you may want to add this environment variable to your bash profile.**
+### Set EYWA_HOME environment variable
+
+```bash
+  export EYWA_HOME=$GOPATH/src/github.com/vivowares/eywa
+```
+
+**Note that `EYWA_HOME` should be absolute path. And you may want to add this environment variable to your bash profile.**
 
 ### Run migration for sqlite db
 
+```bash
+  ./eywa migrate && ./eywa setup_es
 ```
-	cd tasks
-	go run migration.go
-```
 
-By default, Octopus creates db file under at `$OCTOPUS_HOME/db/octopus_development.db` for development mode and `$OCTOPUS_HOME/db/octopus_test.db` for test mode. 
+If you don't have a config file present in `/etc/eywa`, by default, Eywa creates db file under at `$EYWA_HOME/db/eywa_development.db` for development mode and `$EYWA_HOME/db/eywa_test.db` for test mode. 
 
-You can change the default db location in `configs/octopus_development.yml` and `configs/octopus_test.yml` and then build the entire project again. We will refer to these two files as **configuration files** from going onwards.
-
-### Setup ES mappings for Octopus
-
-```
-	cd tasks
-	go run setup_es.go
-``` 
-
-If you ran into the problem connecting to Elasticsearch, check if your ES server is running at port 9200. If not you can modify the ES host and port in the **configuration files**.
+You can change the default db location in `configs/eywa_development.yml` and `configs/eywa_test.yml`. We will refer to these two files as **configuration files** from going onwards.
 
 
 ### Start Octopus
 
-Now that you have most of dependencies ready, you can start Octopus by doing:
+Now that you have most of dependencies ready, you can start Eywa by doing:
 
-```
-	./octopus
+```bash
+  ./eywa serve &
 ```
 
-And Octopus should be listening to your port 8080 for http requests and 8081 for websocket requests by default. **Hoo-Yah!**
+Now Eywa should be listening to your port 8080 for http requests and 8081 for websocket. **Hoo-Yah!**
 
 
 ### Run the tests
 
-There are two parts of the tests, unit tests and integration tests.
+There are two parts of the tests, unit tests and api tests.
 You can use the normal way to start unit tests:
 
-```
-	go test -v ./...
+```bash
+  go test -v ./...
 ```
 
-Ignore anything outputted from tasks directory, they are not part of the tests.
-
-Running the integration test requires to run the Octopus server first. So we recommend to run all the test via the `auto_test.sh` script. 
+Running the integration test requires to run the Eywa server first. So we recommend to run all the test via the `auto_test.sh` script. 
 
 For example:
 
+```bash
+  ./auto_test.sh -v -n 4
 ```
-	./auto_test.sh -v -n 4
-```
-Run all the unit tests for 4 times in verbose mode. All log outputs will be generated into auto_test.log, and will be overridden next time you run the tests.
+>Run all the unit tests for 4 times in verbose mode. All log outputs will be generated into auto_test.log, and will be overridden next time you run the tests.
 
+```bash
+  ./auto_test.sh -vi -n 4
 ```
-	./auto_test.sh -vi -n 4
-```
-Run both unit tests and integration tests for 4 times in verbose mode.
+>Run both unit tests and integration tests for 4 times in verbose mode.
 
 There are a bunch of tests for testing race conditions. If you are interested in running the tests util it fails, you can do:
 
+```bash
+  ./auto_test.sh -vif -n 1000
 ```
-	./auto_test.sh -vif -n 1000
-```
-It will run the tests for no more than 1000 times or util it fails. Or if you are more aggressive to run it endlessly util something fails. Do:
+>It will run the tests for no more than 1000 times or util it fails. Or if you are more aggressive to run it endlessly util something fails. Do:
 
-```
-	./auto_test.sh -vif -n 0
+```bash
+  ./auto_test.sh -vif -n 0
 ```
 
 You can read `./auto_test.sh -h` for more details.
