@@ -21,7 +21,7 @@ Table of Contents
   * [Query for Field Value](https://github.com/vivowares/eywa/wiki/Query-Eywa#query-for-field-value)
   * [Query for Time Series](https://github.com/vivowares/eywa/wiki/Query-Eywa#query-for-time-series)
   * [Query for Raw Data](https://github.com/vivowares/eywa/wiki/Query-Eywa#query-for-raw-data)
-* [Performance]()
+* [Performance](https://github.com/vivowares/eywa/wiki/Performance)
 * [Road Map](https://github.com/vivowares/eywa/wiki/Road-Map)
 * [Setup for Dev/Test](https://github.com/vivowares/eywa/wiki/Setup-for-Dev-and-Test)
 * [FAQ](https://github.com/vivowares/eywa/wiki/FAQ)
