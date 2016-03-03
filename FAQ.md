@@ -15,6 +15,18 @@ Try override these settings in your file:
 
 Please refer to [Configuration Details](https://github.com/vivowares/eywa/wiki/Configuration-Details) for more details.
 
+Change AES credentials
+----------------------------
+
+AES credentials are the secrets keys helps encrypt and decrypt your auth tokens. Same as username and password, you will also want to change them before launching your service. They can be any 16bytes strings.
+
+```yaml
+  security:
+    aes:
+      key: abcedfg123456789
+      iv: zzzxxxmmmddd78
+```
+
 
 Use SSL
 -------
