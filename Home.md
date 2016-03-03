@@ -24,6 +24,6 @@ Table of Contents
 * [Performance]()
 * [Road Map]()
 * [Setup for Dev/Test](https://github.com/vivowares/eywa/wiki/Setup-for-Dev-and-Test)
-* [FAQ]()
+* [FAQ](https://github.com/vivowares/eywa/wiki/FAQ)
   * [Change Password]()
   * [Use SSL]()
