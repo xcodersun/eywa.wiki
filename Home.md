@@ -26,4 +26,5 @@ Table of Contents
 * [Setup for Dev/Test](https://github.com/vivowares/eywa/wiki/Setup-for-Dev-and-Test)
 * [FAQ](https://github.com/vivowares/eywa/wiki/FAQ)
   * [Change Username and Password](https://github.com/vivowares/eywa/wiki/FAQ#change-username-and-password)
+  * [Change AES Credentials](https://github.com/vivowares/eywa/wiki/FAQ#change-aes-credentials)
   * [Use SSL](https://github.com/vivowares/eywa/wiki/FAQ#use-ssl)
