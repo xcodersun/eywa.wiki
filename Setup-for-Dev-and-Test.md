@@ -51,7 +51,7 @@ If you don't have a config file present in `/etc/eywa`, by default, Eywa creates
 You can change the default db location in `configs/eywa_development.yml` and `configs/eywa_test.yml`. We will refer to these two files as **configuration files** from going onwards.
 
 
-### Start Octopus
+### Start Eywa
 
 Now that you have most of dependencies ready, you can start Eywa by doing:
 
