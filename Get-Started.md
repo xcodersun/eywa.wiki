@@ -44,6 +44,15 @@ If you want to run each component of Eywa separately, you can follow this instru
 
     *For Ubuntu, just do `apt-get install sqlite3 -y`.*
 * [Install Java](https://www.digitalocean.com/community/tutorials/how-to-install-java-on-ubuntu-with-apt-get)
+    
+    On Ubuntu, you can do 
+
+```bash
+  sudo apt-get install python-software-properties -y
+  sudo add-apt-repository ppa:webupd8team/java
+  sudo apt-get update
+  sudo apt-get install oracle-java8-installer
+```
 * [Install Elasticsearch 2.1](https://www.elastic.co/guide/en/elasticsearch/reference/2.1/_installation.html)
 * [Install mapper-size plugin](https://www.elastic.co/guide/en/elasticsearch/plugins/2.1/mapper-size.html)
 
