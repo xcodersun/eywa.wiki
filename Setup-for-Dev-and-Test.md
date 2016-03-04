@@ -1,20 +1,6 @@
 ### Prerequisites
-* [Download and install Sqlite3](https://www.sqlite.org/download.html)
-* [Download and install Elasticsearch 2.1](https://www.elastic.co/guide/en/elasticsearch/reference/2.1/_installation.html)
-* [Install ES plugins](https://www.elastic.co/guide/en/elasticsearch/plugins/2.1/mapper-size.html)
-* Install go1.5.1
-   
-   We suggest to use [gvm](https://github.com/moovweb/gvm) to manage the golang versions and your GOPATH.
-   
-   There is a known issue during installing go1.5.1 with GOROOT setting. Following is the solution. Please refer to [this issue](https://github.com/moovweb/gvm/issues/155) for more details.
-```bash
-    gvm install go1.4
-    gvm use go1.4
-    export GOROOT_BOOTSTRAP=$GOROOT
-    gvm install go1.5.1
-    gvm use go1.5.1 --default
-    gvm uninstall go1.4
-```
+
+Install all necessary components. Please follow this [instructions](https://github.com/vivowares/eywa/wiki/Get-Started#install-different-components-separately). 
    
 ### Download the project repo
 
