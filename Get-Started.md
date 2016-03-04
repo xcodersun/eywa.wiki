@@ -67,6 +67,12 @@ If you want to run each component of Eywa separately, you can follow this instru
 
 For information about how to config Elasticsearch, you should be able to find their [official documentation](https://www.elastic.co/guide/en/elasticsearch/reference/2.1/setup-configuration.html) pretty helpful.
 
+And then restart your elasticsearch:
+
+```bash
+  sudo service elasticsearch restart
+```
+
 * Install go1.5.1
 
 We suggest to use [gvm](https://github.com/moovweb/gvm) to manage golang versions and your $GOPATH. While there is a known issue during installing go1.5.1 with $GOROOT setting, following this solution can help get you through. Please refer to [this issue](https://github.com/moovweb/gvm/issues/155) for more details.
