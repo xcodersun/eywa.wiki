@@ -15,7 +15,7 @@ This [tutorial](https://www.digitalocean.com/community/tutorials/how-to-install-
 * Running the container, with default minimal setup
 
 ```bash
-  docker run -d -p 8080:8080 -p 8081:8081 -e "ES_HEAP_SIZE=512m" -v /var/elasticsearch:/var/elasticsearch -v /var/eywa:/var/eywa vivowares/eywa:latest
+  docker run -t -d -p 8080:8080 -p 8081:8081 -e "ES_HEAP_SIZE=512m" -v /var/elasticsearch:/var/elasticsearch -v /var/eywa:/var/eywa vivowares/eywa:latest
 ```
 
 This will download our latest docker image and start both Elasticsearch and Eywa in the same container. Elasticsearch will be using minimal configuration of 512mb memory, and Eywa will be using default setup too.
