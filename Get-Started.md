@@ -45,7 +45,7 @@ If you want to run each component of Eywa separately, you can follow this instru
     *For Ubuntu, just do `apt-get install sqlite3 -y`.*
 * [Install Java](https://www.digitalocean.com/community/tutorials/how-to-install-java-on-ubuntu-with-apt-get)
     
-    On Ubuntu, you can do 
+    *For Ubuntu, you can do: *
 
 ```bash
   sudo apt-get install python-software-properties -y
