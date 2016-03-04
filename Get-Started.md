@@ -42,7 +42,7 @@ If you want to run each component of Eywa separately, you can follow this instru
 
 * [Install Sqlite3](https://www.sqlite.org/download.html) 
 
-    *For Ubuntu, just do `sudo apt-get install sqlite3 libsqlite3-dev -y`.*
+    *For Ubuntu, just do `sudo apt-get update && sudo apt-get install sqlite3 libsqlite3-dev -y`.*
 * [Install Java](https://www.digitalocean.com/community/tutorials/how-to-install-java-on-ubuntu-with-apt-get)
     
     *For Ubuntu, you can do:*
