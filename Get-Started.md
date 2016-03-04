@@ -74,6 +74,7 @@ We suggest to use [gvm](https://github.com/moovweb/gvm) to manage golang version
 * Install Eywa
 
 ```bash
+  go get github.com/vivowares/eywa
   go install github.com/vivowares/eywa
 ```
 
