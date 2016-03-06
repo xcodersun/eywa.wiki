@@ -113,5 +113,8 @@ For details about benchmark options, please check `./benchmark -h`
 
 Test Result
 -----------
+
+Let's take a look at some graphs.
+
 [[images/Perf-Monitoring.png | width=100]]
 
