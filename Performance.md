@@ -116,4 +116,4 @@ Test Result
 
 Let's take a look at some graphs.
 
-[[images/Perf-Monitoring.png]]
+<img src="https://github.com/vivowares/eywa/wiki/images/Perf-Monitoring.png" alt="alt text" width="500" height="900">
