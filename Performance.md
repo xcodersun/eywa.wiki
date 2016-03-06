@@ -116,4 +116,7 @@ Test Result
 
 Let's take a look at some graphs.
 
+##### **Slop of Connection Counts:**
+<img src="https://github.com/vivowares/eywa/wiki/images/Counts-Trend.png" alt="alt text" width="500" height="900">
+
 <img src="https://github.com/vivowares/eywa/wiki/images/Perf-Monitoring.png" alt="alt text" width="500" height="900">
