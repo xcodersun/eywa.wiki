@@ -109,7 +109,7 @@ Each with 2 CPU / 4 GB, Ubuntu 14.04.3x64, 60GB SSD, San Francisco
 
 This starts 50,000 connections to the server on each client, each client will ping server 50 times, and send 50 messages, with interval randomly decided up to 5 minutes. This mimics the behavior of average use of home automation devices. Each machines starts new client within 100 milliseconds, randomized.
 
-For details about benchmark options, please check `./benchmark -h`
+For details about benchmark options, please check `./benchmark -h` and [source code](https://github.com/vivowares/eywa/blob/master/benchmark/benchmark.go)
 
 Test Result
 -----------
