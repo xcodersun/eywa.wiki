@@ -114,3 +114,4 @@ For details about benchmark options, please check `./benchmark -h`
 Test Result
 -----------
 
+![Server Monitoring](https://raw.githubusercontent.com/vivowares/eywa.wiki/master/Perf-Monitoring.png)
