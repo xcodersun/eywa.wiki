@@ -5,19 +5,33 @@ Test Setup
 
 ##### **Server Configuration:**
 
-1 CPU / 1 GB, Ubuntu 14.04.3x64, 30GB SSD, San Francisco
+8 CPU / 16 GB, Ubuntu 14.04.3x64, 160GB SSD, San Francisco
 
-Basic Tunning: ulimit -n 1048576
+##### **Server Basic Tuning:**
 
-Octopus configuration:
-
+```bash
+  sysctl net.ipv4.ip_local_port_range="11000 61000"
+  sysctl net.ipv4.tcp_fin_timeout=1
+  sysctl -w fs.file-max=12000500
+  sysctl -w fs.nr_open=20000500
+  ulimit -n 20000000
+  sysctl -w net.ipv4.tcp_mem='10000000 10000000 10000000'
+  sysctl -w net.ipv4.tcp_rmem='512 512 512'
+  sysctl -w net.ipv4.tcp_wmem='512 512 512'
+  sysctl -w net.core.rmem_max=16384
+  sysctl -w net.core.wmem_max=16384
 ```
-auto_reload: 10m
+
+We know that Eywa is bounded by memory, and also provided that most of the embedded devices have limited memory size, we tune the tcp buffers to be 512 bytes. Also set maximum open files to be 2 million. Enough for our benchmark.
+
+##### **Eywa configuration:**
+
+```yaml
 service:
   host: localhost
-  http_port: 8080
-  ws_port: 8081
-  pid_file: /var/octopus/octopus.pid
+  api_port: 8080
+  device_port: 8081
+  pid_file: /var/eywa/eywa.pid
 security:
   dashboard:
     username: root
@@ -25,87 +39,78 @@ security:
     token_expiry: 24h
     aes:
       key: abcdefg123456789
-      iv: abcdefg123456789
+      iv: 123456789abcdefg
   ssl:
-    certfile:
-    keyfile:
-connections:
+    cert_file:
+    key_file:
+websocket_connections:
   registry: memory
-  nshards: 8
-  init_shard_size: 1024
+  nshards: 16
+  init_shard_size: 4096
   request_queue_size: 8
-  expiry: &expiry 300s
   timeouts:
-    write: 2s
-    read: *expiry
-    request: 2s
-    response: 8s
+    write: 8s
+    read: 600s
+    request: 8s
+    response: 16s
   buffer_sizes:
-    read: 1024
-    write: 1024
+    read: 512
+    write: 512
 indices:
+  disable: true
   host: localhost
   port: 9200
   number_of_shards: 8
   number_of_replicas: 0
-  ttl_enabled: true
-  ttl: '336h'
+  ttl_enabled: false
+  ttl: 0s
 database:
   db_type: sqlite3
-  db_file: /var/octopus/octopus.db
+  db_file: /var/eywa/eywa.db
 logging:
-  octopus:
-    filename: /var/octopus/octopus.log
+  eywa:
+    filename: /var/eywa/eywa.log
     maxsize: 1024
     maxage: 7
     maxbackups: 5
     level: info
-    buffer_size: 1024
+    buffer_size: 512
   indices:
-    filename: /var/octopus/indices.log
+    filename: /var/eywa/indices.log
     maxsize: 1024
     maxage: 7
     maxbackups: 5
     level: warn
-    buffer_size: 1024
+    buffer_size: 512
   database:
-    filename: /var/octopus/db.log
+    filename: /var/eywa/db.log
     maxsize: 1024
     maxage: 7
     maxbackups: 5
     level: warn
-    buffer_size: 1024
+    buffer_size: 512
 ```
+
+As you can see, we disabled the indexing, because indexing performance is not part of our project. Each connection is also allocated with 512 bytes read buffer and 512 bytes write buffer.
 
 ##### **Client Configuration:**
 
-2 client servers.
+20 client servers.
 
 Each with 2 CPU / 4 GB, Ubuntu 14.04.3x64, 60GB SSD, San Francisco
 
-Basic Tunning: ulimit -n 1048576
+**Same TCP and system tuning as server side.**
 
-Benchmark command:
+##### **Benchmark command:**
 
-`go run tasks/benchmark.go  -host=<server host> -ports=8080:8081 -user=root -passwd=waterISwide -fields=temperature:float -c=20000 -p=5 -m=5 -r=300s -w=10s -i=20000 -I=3 > bench.log 2>&1`
+```bash
+  ./benchmark -host=<server ip> -ports=8080:8081 -user=root -passwd=waterISwide -fields=temperature:float -c=50000 -p=50 -m=50 -r=3600s -w=20s -i=300000 -I=100 -s=5s
+```
 
-For details about benchmark options, please check `go run tasks/benchmark.go -h`
+This starts 50,000 clients to the server on each client, each client will ping server 50 times, and send 50 messages, with interval randomly decided up to 5 minutes. This mimics the behavior of average use of home automation devices. Each machines starts new client within 100 milliseconds, randomized.
 
-### Test Result
+For details about benchmark options, please check `./benchmark -h`
 
-We skipped the indexing while benchmarking Octopus. Because with indexing, the performance bottleneck is essentially the Elasticsearch. Improving Elasticsearch indexing involves details about clustering management and more, which are not part of Octopus project.
+Test Result
+-----------
 
->On this 1 cpu / 1gb mem virtualized node from Digital Ocean, Octopus managed to keep track of 40,000 connections at the same time. All messages, and ping-pong were performed without errors.
-
->load avg: 0.35, 0.23, 0.17
-
->cpu percentage: 23.6%
-
->memory percentage: 73%
-
-
-Aftering pushing the number of connections to 45,000. Octopus was killed by system due to
-memory usage.
-
-*We believe that with some tcp tunning, an 8CPU/32GB server or up, can track more than 1 million devices.*
-*We will try to setup another benchmark test to see how to make this happen.*
