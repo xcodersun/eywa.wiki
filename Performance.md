@@ -116,5 +116,4 @@ Test Result
 
 Let's take a look at some graphs.
 
-[[images/Perf-Monitoring.png | width=100]]
-
+[[images/Perf-Monitoring.png]]
