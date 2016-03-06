@@ -117,6 +117,17 @@ Test Result
 Let's take a look at some graphs.
 
 ##### **Slop of Connection Counts:**
-<img src="https://github.com/vivowares/eywa/wiki/images/Counts-Trend.png" alt="alt text" width="500" height="900">
+<img src="https://github.com/vivowares/eywa/wiki/images/Counts-Trend.png" alt="alt text" width="500" height="280">
+
+It took 40 minutes to create 1 million connections for clients.
+
+Below are system graphs collected by [datadog](https://www.datadoghq.com/).
 
 <img src="https://github.com/vivowares/eywa/wiki/images/Perf-Monitoring.png" alt="alt text" width="500" height="900">
+
+These graph clearly shows that memory is the bottleneck of connection limits on a single server, while cpu has a lot of buffer.
+
+Conclusion   (TL;DR)
+------------------
+
+Thanks to golang's exceptional threading model, Eywa can keep track of 1 million connections with tuned tcp configurations on a 16GB machine. While CPU is not the limiting factor, memory is consumed roughly 15KB per connection.
