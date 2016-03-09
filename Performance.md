@@ -116,7 +116,7 @@ Test Result
 
 Let's take a look at some graphs.
 
-##### **Slop of Connection Counts:**
+##### **Slope of Connection Counts:**
 <img src="https://github.com/vivowares/eywa/wiki/images/Counts-Trend.png" alt="alt text" width="500" height="280">
 
 The trending data can be downloaded [here](https://raw.githubusercontent.com/wiki/vivowares/eywa/data/time-counts.csv).
