@@ -1,7 +1,7 @@
 Once your devices are generating data to Eywa, you should be able to query various data out of it.
 This page describes the simple query interfaces to achieve that goal.
 
-For better understanding, let's take a look some example data.
+For better understanding, let's take a look at some example data.
 
 *Channel Definition*
 
