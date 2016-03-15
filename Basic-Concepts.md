@@ -44,3 +44,5 @@ Tags are interesting, it tells more information about the data. In this example,
 Access Tokens are something you will be using to grant your device access to Eywa. In the initial handshake, Eywa will check if the request carries a registered access token in the header. Also, by changing the access token, you can turn on/off the access for a set of devices.
 
 For more details about how to connect to Eywa, please move to [Connect to Eywa](https://github.com/vivowares/eywa/wiki/Connect-to-Eywa)
+
+**Channel management can be done via our Dashboard. However before it is released, you can use our [command line tool] for interactively talk to Eywa. The same tool can also help you check the status of connected devices and the indexed data sent from device for debugging.**
