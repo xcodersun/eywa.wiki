@@ -27,7 +27,7 @@ The easiest way to install docker is through the command below provided by [DaoC
 This will download our latest docker image and start both Elasticsearch and Eywa in the same container. Elasticsearch will be using minimal configuration of 512mb memory, and Eywa will be using default setup too.
 After a couple of seconds or so, Eywa should be listening to both 8080 and 8081 ports.
 
-One thing to note about is these two directories: `/var/elasticsearch` and `/var/eywa`. The first one stores all your indices and the second one stores all your metadata including [channels](https://github.com/vivowares/eywa/wiki/Basic-Concepts#channel), etc. So next time when you restart the docker or, upgrade Eywa with newer version, remember to map the same directory by `-v /var/eywa:/var/eywa` and `-v /var/elasticsearch:/var/elasticsearch` so that all your old data will be retained. 
+One thing to note about is these two directories: `/var/elasticsearch` and `/var/eywa`. The first one stores all your indices and the second one stores all your log, metadata including [channels](https://github.com/vivowares/eywa/wiki/Basic-Concepts#channel), etc. So next time when you restart the docker or, upgrade Eywa with newer version, remember to map the same directory by `-v /var/eywa:/var/eywa` and `-v /var/elasticsearch:/var/elasticsearch` so that all your old data will be retained. 
 
 Eywa by default looks at `/etc/eywa/eywa.yml` for configurations, if you want to provide your own configs you should also do `-v /your/config/dir:/etc/eywa`. For more details about how to configure Eywa, please check out the [Configuration](https://github.com/vivowares/eywa/wiki/Configuration-Details) section.
 
