@@ -1,6 +1,6 @@
 **Eywa** is essentially a connection manager that keeps track of connected devices. More than just connecting devices, it is also capable of sending control commands, collecting data from them, providing query interfaces that can be used for data visualization. Eywa lets the teams of embedded system developers to forget about reinventing the backend services and provides commonly used protocols: http, websocket, mqtt etc. to make real-time communication easily achievable.
 
-If you find any issues/bugs or have specific feature requests please [report to us](seayo@vivowares.com). Our [forum](https://groups.google.com/forum/#!forum/goeywa) is also open for all related discussions.
+If you find any issues/bugs or have specific feature requests please <a href="mailto:seayo@vivowares.com">report to us</a>. Our [forum](https://groups.google.com/forum/#!forum/goeywa) is also open for all related discussions.
 
 Table of Contents
 -----------------
