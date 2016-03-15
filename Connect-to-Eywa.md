@@ -47,7 +47,7 @@ via Websocket
 To set up the connection, make a websocket *GET* request like this:
 
 ```bash
-GET -H "AccessToken: abcdefg" "http://localhost:8081/ws/channels/<channel_id>/devices/<device_id>?building=west-1&floor=3&room=1102&room_type=luxry"
+GET -H "AccessToken: abcdefg" "http://localhost:8081/channels/<channel_id>/devices/<device_id>/ws?building=west-1&floor=3&room=1102&room_type=luxry"
 ```
 
 Similar to HTTP requests, tags are recommended to be appended in the url. This way any data you are sending to Eywa from onwards will be tagged automatically, unless you want to override them with in the message body.
