@@ -362,5 +362,20 @@ curl -XGET -H 'Authentication: <auth_token>' "http://<eywa_server>:<eywa_port>/a
 }
 ```
 
+#### Send Async Signal to Device
+
+**request**
+
+```bash
+  curl -XPOST -H 'Authentication: <auth_token>' "http://<eywa_server>:<eywa_port>/admin/channels/<channel_id>/devices/<device_id>/send" -d '
+ this can be a binary data
+'
+```
+
+**response**
+
+*Eywa will return 200 if message is sent. Or return error message if device is not online.*
+
+
 API Endpoints
 -------------
