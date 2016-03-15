@@ -12,7 +12,7 @@ Here is a table of configs for Eywa:
 |service.api_port|  8080 |Port that Eywa will be listening to for API's. |
 |service.device_port|  8081|Port that Eywa will be accepting connections from devices. |
 |service.pid_file|  /var/eywa/eywa.pid|File that records the current running Eywa's pid. (Not recommended to change) |
-|service.assets|  <empty>| Eywa will come with an admin panel including data visualization soon. Leave this blank for now.|
+|service.assets|  `<`empty`>`| Eywa will come with an admin panel including data visualization soon. Leave this blank for now.|
 |security.dashboard.username|  root |Dashboard username. Change it for production use. |
 |security.dashboard.password| waterISwide |Password for the dashboard user. Change it for production use.| 
 |security.dashboard.token_expiry|  24 hours|Settings for token to expire. |
