@@ -113,11 +113,33 @@ This returns the `auth_token` and its expiration time. By default, a auth_token 
 
 Some security settings are hidden from the response.
 
-
-
-
-
 #### Update the Settings Dynamically
+
+**request**
+
+```bash
+curl -XPUT -H 'Authentication: <auth_token>' "http://<eywa_server>:<eywa_port>/admin/configs" -d '{
+  "connections": {
+    "http": {
+      "timeouts": {
+        "long_polling": "300s"
+      }
+    }
+  }
+}'
+```
+
+This updates the http long-polling timeouts dynamically. 
+**response**
+
+It returns the similar response as [getting the current settings](), with updated values. 
+
+If you are updating username or password, upon success, you will be required to login again with the updated credentials.
+
+**Note that while dynamic settings allow you to change Eywa's behavior without restarting the server, all the updated settings are not persisted. Once Eywa is restarted, they will be gone. So please always make sure your configuration file is updated too.**
+
+
+
 
 
 API Endpoints
