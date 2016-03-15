@@ -362,7 +362,7 @@ curl -XGET -H 'Authentication: <auth_token>' "http://<eywa_server>:<eywa_port>/a
 }
 ```
 
-#### Send Async Signal to Device
+#### Send QoS=0 Signal to Device
 
 **request**
 
@@ -375,6 +375,25 @@ curl -XGET -H 'Authentication: <auth_token>' "http://<eywa_server>:<eywa_port>/a
 **response**
 
 *Eywa will return 200 if message is sent. Or return error message if device is not online.*
+
+
+#### Send QoS=1 Signal to Device
+
+**request**
+
+```bash
+  curl -XPOST -H 'Authentication: <auth_token>' "http://<eywa_server>:<eywa_port>/admin/channels/<channel_id>/devices/<device_id>/request" -d '
+ this can be a binary data
+'
+```
+
+**response**
+
+```bash
+whatever response from the device
+```
+
+**Note this is a QoS=1 message and will only be available for websocket connections.**
 
 
 API Endpoints
