@@ -93,3 +93,7 @@ This message is telling the client to turn on the cooler. To respond back to ser
 As you can see, **the message_id responded back to server has to be the same as what the client receives**. This is because that Eywa uses this message_id to keep track of synchronous messages.
 
 *The response message can be basically anything in whatever format: telling the error, or the success, or even more information. As long as they are understood by the requester*.
+
+
+QoS of Messaging
+----------------
