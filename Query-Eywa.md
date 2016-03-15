@@ -99,7 +99,7 @@ GET http://<eywa_ip>:<eywa_port>/admin/channels/<channel_id>/value?field=<field>
 **example**
 
 ```bash
-GET http://<eywa_ip>:<eywa_port>/admin/channels/<channel_id>/value?field=depth&tags=reporter:eq:mike&summary_type=avg&time_range=1449436224077:
+GET http://<eywa_ip>:<eywa_port>/admin/channels/GDE3N17PA5gXAlVj/value?field=depth&tags=reporter:eq:mike&summary_type=avg&time_range=1449436224077:
 ```
 
 **response**
@@ -111,7 +111,7 @@ GET http://<eywa_ip>:<eywa_port>/admin/channels/<channel_id>/value?field=depth&t
 Specifically, for querying gauges,
 
 ```bash
-GET http://<eywa_ip>:<eywa_port>/admin/channels/<channel_id>/value?field=depth&tags=reporter:eq:mike&summary_type=last
+GET http://<eywa_ip>:<eywa_port>/admin/channels/GDE3N17PA5gXAlVj/value?field=depth&tags=reporter:eq:mike&summary_type=last
 ```
 **response**
 
@@ -137,7 +137,7 @@ GET http://<eywa_ip>:<eywa_port>/admin/channels/<channel_id>/series?field=<field
 **example**
 
 ```
-GET http://<eywa_ip>:<eywa_port>/admin/channels/<channel_id>/series?field=depth&tags=reporter:eq:mike&summary_type=avg&time_range=1449436224077:1449436235379&time_interval=1s
+GET http://<eywa_ip>:<eywa_port>/admin/channels/GDE3N17PA5gXAlVj/series?field=depth&tags=reporter:eq:mike&summary_type=avg&time_range=1449436224077:1449436235379&time_interval=1s
 ```
 
 **response**
