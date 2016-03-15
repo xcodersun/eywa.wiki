@@ -401,4 +401,12 @@ API Endpoints
 
 **We strongly go against to expose these API endpoints directly to your mobile app, because it make Eywa vulnerable for various of attack.** These endpoints designed for your other application layer service inside of your virtual private network. You should do more authentication, encryption in your application layer services instead of relying everything on Eywa.
 
+Currently 5 API endpoints are exposed
 
+```
+GET  http://<eywa_server>:<eywa_port>/channels/<channel_id>/value
+GET  http://<eywa_server>:<eywa_port>/channels/<channel_id>/series
+GET  http://<eywa_server>:<eywa_port>/channels/<channel_id>/devices/<device_id>/status"
+POST http://<eywa_server>:<eywa_port>/channels/<channel_id>/devices/<device_id>/send
+POST http://<eywa_server>:<eywa_port>/channels/<channel_id>/devices/<device_id>/request"
+```
