@@ -1,7 +1,7 @@
 Admin Endpoints
 ---------------
 
-### Update the Settings Dynamically
+#### Update the Settings Dynamically
 
 
 API Endpoints
