@@ -63,10 +63,10 @@ Here is a table of configs for Eywa:
 |logging.database.buffer_size| 512 lines|Buffer size of Eywa's database logger. Before it's filled, logs won't be flushed to disk. |
 
 
-Dynamic Configs via API
------------------------
+Dynamic Configs via Admin Endpoints
+-----------------------------------
 
-There are a few settings can be updated via [Admin API](https://github.com/vivowares/eywa/wiki/RESTful-API's#admin-endpoints). They are:
+There are a few settings can be updated via [Admin Endpoints](https://github.com/vivowares/eywa/wiki/RESTful-API's#admin-endpoints). They are:
 
 ```yaml
 security.dashboard.username:
