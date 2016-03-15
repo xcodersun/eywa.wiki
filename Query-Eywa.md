@@ -98,7 +98,7 @@ GET http://<eywa_ip>:<eywa_port>/admin/channels/<channel_id>/value?field=<field>
 **example**
 
 ```bash
-GET /api/channels/<channel_id>/value?field=depth&tags=reporter:eq:mike&summary_type=avg&time_range=1449436224077:
+GET http://<eywa_ip>:<eywa_port>/admin/channels/<channel_id>/value?field=depth&tags=reporter:eq:mike&summary_type=avg&time_range=1449436224077:
 ```
 
 **response**
@@ -110,7 +110,7 @@ GET /api/channels/<channel_id>/value?field=depth&tags=reporter:eq:mike&summary_t
 Specifically, for querying gauges,
 
 ```bash
-GET /api/channels/<channel_id>/value?field=depth&tags=reporter:eq:mike&summary_type=last
+GET http://<eywa_ip>:<eywa_port>/admin/channels/<channel_id>/value?field=depth&tags=reporter:eq:mike&summary_type=last
 ```
 **response**
 
@@ -126,7 +126,7 @@ This is used to query for a series of timestamped values with applied summaries 
 **request**
 
 ```bash
-GET /api/channels/<channel_id>/series?field=<field>&tags=<tagging expression>&summary_type=<summary_type>&time_range=<time_range expression>&time_interval=<interval expression>
+GET http://<eywa_ip>:<eywa_port>/admin/channels/<channel_id>/series?field=<field>&tags=<tagging expression>&summary_type=<summary_type>&time_range=<time_range expression>&time_interval=<interval expression>
 ```
 
 `field`, `time_range`, `time_interval`, `summary_type` are required.
@@ -136,7 +136,7 @@ GET /api/channels/<channel_id>/series?field=<field>&tags=<tagging expression>&su
 **example**
 
 ```
-GET /api/channels/<channel_id>/series?field=depth&tags=reporter:eq:mike&summary_type=avg&time_range=1449436224077:1449436235379&time_interval=1s
+GET http://<eywa_ip>:<eywa_port>/admin/channels/<channel_id>/series?field=depth&tags=reporter:eq:mike&summary_type=avg&time_range=1449436224077:1449436235379&time_interval=1s
 ```
 
 **response**
@@ -172,7 +172,7 @@ This is usually for testing purposes, or data exporting. And there are two modes
 **request**
 
 ```
-GET /channels/<channel_id>/raw?tags=<tagging expression>&time_range=<time_range expression>&nop=true
+GET http://<eywa_ip>:<eywa_port>/admin/channels/<channel_id>/raw?tags=<tagging expression>&time_range=<time_range expression>&nop=true
 ```
 
 `time_range` is required while `tags` is optional.
@@ -180,7 +180,7 @@ GET /channels/<channel_id>/raw?tags=<tagging expression>&time_range=<time_range 
 **example**
 
 ```
-GET /channels/1/raw?tags=reporter:eq:mike&time_range=1449436224077:1449436235379&nop=true
+GET http://<eywa_ip>:<eywa_port>/admin/channels/1/raw?tags=reporter:eq:mike&time_range=1449436224077:1449436235379&nop=true
 ```
 
 **response**
@@ -193,7 +193,7 @@ GET /channels/1/raw?tags=reporter:eq:mike&time_range=1449436224077:1449436235379
 **request**
 
 ```
-GET /channels/<channel_id>/raw?tags=<tagging expression>&time_range=<time_range expression>&nop=false
+GET http://<eywa_ip>:<eywa_port>/admin/channels/<channel_id>/raw?tags=<tagging expression>&time_range=<time_range expression>&nop=false
 ```
 
 `time_range` is required while `tags` is optional.
@@ -201,7 +201,7 @@ GET /channels/<channel_id>/raw?tags=<tagging expression>&time_range=<time_range 
 **example**
 
 ```
-GET /channels/1/raw?tags=reporter:eq:mike&time_range=1449436224077:1449436235379&nop=false
+GET http://<eywa_ip>:<eywa_port>/admin/channels/1/raw?tags=reporter:eq:mike&time_range=1449436224077:1449436235379&nop=false
 ```
 
 **response**
