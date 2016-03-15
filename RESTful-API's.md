@@ -1,1 +1,6 @@
-blank
+Admin Endpoints
+---------------
+
+
+API Endpoints
+-------------
