@@ -20,6 +20,7 @@ Table of Contents
   * [via WebSocket](https://github.com/vivowares/eywa/wiki/Connect-to-Eywa#via-websocket)
     * [Pinging the Server](https://github.com/vivowares/eywa/wiki/Connect-to-Eywa#pinging-the-server)
     * [Message Types](https://github.com/vivowares/eywa/wiki/Connect-to-Eywa#message-types)
+  * [QoS of Messaging](https://github.com/vivowares/eywa/wiki/Connect-to-Eywa#qos-of-messaging) 
 * [Query Eywa](https://github.com/vivowares/eywa/wiki/Query-Eywa)
   * [Basic Syntax](https://github.com/vivowares/eywa/wiki/Query-Eywa#basic-syntax)
   * [Query for Field Value](https://github.com/vivowares/eywa/wiki/Query-Eywa#query-for-field-value)
