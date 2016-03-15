@@ -31,10 +31,10 @@ One thing to note about is these two directory: `/var/elasticsearch` and `/var/e
 
 Eywa by default looks at `/etc/eywa/eywa.yml` for configurations, if you want to provide your own configs you should also do `-v /your/config/dir:/etc/eywa`. For more details about how to configure Eywa, please check out the [Configuration](https://github.com/vivowares/eywa/wiki/Configuration-Details) section.
 
-You can check if eywa is alive by:
+Once the docker container starts, You can check if eywa is alive by:
 
 ```bash
-  curl localhost:8080/
+  curl localhost:8080/greeting
 ```
 
 Which should return something like:
