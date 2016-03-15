@@ -12,7 +12,8 @@ For better understanding, let's take a look at some example data.
     "depth": "int",
     "width": "int"
   },
-  "tags": ["location", "reporter", "weather"]
+  "tags": ["location", "reporter", "weather"],
+  "access_tokens": ["12345"]
 }
 ```
 
