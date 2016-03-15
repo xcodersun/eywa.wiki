@@ -26,6 +26,20 @@ We assume you have already read the example [channel definition](https://github.
 
 ### Long Polling from Eywa
 
+While http post requests help devices to send interesting data, http long-polling helps to send signal back to devices. A typical long-polling request looks like:
+
+```bash
+curl -XPOST -H "AccessToken: abcdefg" "http://localhost:8081/channels/<channel_id>/devices/<device_id>/poll?building=west-1&floor=3&room=1102&room_type=luxry" -d '{
+  "brightness": 5,
+  "cooler": true,
+  "humidity": 75,
+  "noise": 35.7,
+  "pm2_5": 45,
+  "temperature": 74.2
+}'
+```
+
+The only differences here are the url and http method. The url here is tailed with `poll` instead of `push` from last example. And we use `GET` for long-polling connections. With this example, Eywa will also index the data from the payload, and wait for signals that will be sent to device. Each long-polling connection times out in 10 minutes by default, while it's tunable through the configuration file or [via API](https://github.com/vivowares/eywa/wiki/Configuration-Details#dynamic-configs-via-api).
 
 via Websocket
 -------------
