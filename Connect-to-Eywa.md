@@ -8,12 +8,12 @@ via HTTP
 
 ### Push Data to Eywa
 
-By using http requests, devices can only upload data, while websocket connection enables the control of devices. 
+By using http requests, devices can upload data for indexing.
 
 A typical RESTful http request would be:
 
 ```bash
-curl -XPOST -H "AccessToken: abcdefg" "http://localhost:8081/channels/<channel_id>/devices/<device_id>/upload?building=west-1&floor=3&room=1102&room_type=luxry" -d '{
+curl -XPOST -H "AccessToken: abcdefg" "http://localhost:8081/channels/<channel_id>/devices/<device_id>/push?building=west-1&floor=3&room=1102&room_type=luxry" -d '{
   "brightness": 5,
   "cooler": true,
   "humidity": 75,
