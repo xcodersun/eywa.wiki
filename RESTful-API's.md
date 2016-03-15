@@ -398,3 +398,7 @@ whatever response from the device
 
 API Endpoints
 -------------
+
+**We strongly go against to expose these API endpoints directly to your mobile app, because it make Eywa vulnerable for various of attack.** These endpoints designed for your other application layer service inside of your virtual private network. You should do more authentication, encryption in your application layer services instead of relying everything on Eywa.
+
+
