@@ -132,7 +132,7 @@ curl -XPUT -H 'Authentication: <auth_token>' "http://<eywa_server>:<eywa_port>/a
 This updates the http long-polling timeouts dynamically. 
 **response**
 
-It returns the similar response as [getting the current settings](), with updated values. 
+It returns the similar response as [getting the current settings](https://github.com/vivowares/eywa/wiki/RESTful-API's#get-current-settings), with updated values. 
 
 If you are updating username or password, upon success, you will be required to login again with the updated credentials.
 
