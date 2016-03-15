@@ -22,7 +22,7 @@ curl -XPOST -H "AccessToken: abcdefg" "http://localhost:8081/channels/<channel_i
   "temperature": 74.2
 }'
 ```
-We assume you have already read the example [channel definition](https://github.com/vivowares/eywa/wiki/Basic-Concepts#channel). And you can see that tag values are appended in the url params. Field values are provided in json format.
+We assume you have already read the example [channel definition](https://github.com/vivowares/eywa/wiki/Basic-Concepts#channel). And you can see that tag values are appended in the url params. Field values are provided in json format in the payload.
 
 ### Long Polling from Eywa
 
