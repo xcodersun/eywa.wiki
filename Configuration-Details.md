@@ -30,7 +30,7 @@ Here is a table of configs for Eywa:
 |connections.websocket.request_queue_size| 8|Each websocket connection can queue up some requests. Increasing this size if you have bursts of requests going into one single connection and that connection won't be able to consume quickly. Any request that gets backlogged beyond this size, will be dropped and returned as failure. |
 |connections.websocket.timeouts.write|  4 seconds| If the request to the client takes more than this value, connection will be considered dead. |
 |connections.websocket.timeouts.read|  5 minutes |Websocket clients need to regularly Ping Eywa in order to keep the connection alive. Tune this parameter if your client pings less often than per 5 min. |
-|connections.websocket.timeouts.request|  4 seconds|If the requests are not sent successfully within this value, request will be considered failure. The cause can either be connection slowness or too many requests are queued up. Connection won't be considered dead as oppose to `websocket_connections.timeouts.write`. |
+|connections.websocket.timeouts.request|  4 seconds|If the requests are not sent successfully within this value, request will be considered failure. The cause can either be connection slowness or too many requests are queued up. Connection won't be considered dead as oppose to `connections.websocket.timeouts.write`. |
 |connections.websocket.timeouts.response|  16 seconds|For some requests that require clients' response, the requester waits for this amount of time. Increase it if you know you local network is slow. |
 |connections.websocket.buffer_sizes.read|  1024 bytes |The buffer size for reading from the client. |
 |connections.websocket.buffer_sizes.write| 1024 bytes |  The buffer size for writing to the client. |
