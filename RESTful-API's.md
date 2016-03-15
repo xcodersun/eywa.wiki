@@ -138,7 +138,153 @@ If you are updating username or password, upon success, you will be required to 
 
 **Note that while dynamic settings allow you to change Eywa's behavior without restarting the server, all the updated settings are not persisted. Once Eywa is restarted, they will be gone. So please always make sure your configuration file is updated too.**
 
+#### List Channels
 
+List all the defined channels with brief information.
+
+**request**
+
+```bash
+  curl -XGET -H 'Authentication: <auth_token>' http://<eywa_server>:<eywa_port>/admin/channels
+```
+
+**response**
+
+```json
+[
+  {
+    "id": "GDE3N17PA5gXAlVj",
+    "name": "hotel monitoring",
+    "description": "This is a channel created for monitoring hotel."
+  },
+  {
+    "id": "B0bnv47Mm7Gdj63w",
+    "name": "test123",
+    "description": "test12333"
+  }
+]
+```
+
+#### Show Channel details
+
+**request**
+
+```bash
+  curl -XGET -H 'Authentication: <auth_token>' http://<eywa_server>:<eywa_port>/admin/channels/<channel_id>
+```
+
+**response**
+
+```json
+{
+  "id": "GDE3N17PA5gXAlVj",
+  "name": "hotel monitoring",
+  "description": "This is a channel created for monitoring hotel.",
+  "tags": [
+    "hotel",
+    "building",
+    "floor",
+    "room",
+    "room_type"
+  ],
+  "fields": {
+    "brightness": "int",
+    "co2": "int",
+    "cooler": "boolean",
+    "humidity": "int",
+    "light1": "boolean",
+    "light2": "boolean",
+    "pm2_5": "int",
+    "sound": "int",
+    "temperature": "float"
+  },
+  "access_tokens": [
+    "abcdefg"
+  ]
+}
+```
+
+#### Delete Channel
+
+In development mode, you may want to delete the created channel. **However, if your channels are in production mode, which means you have devices that are connection to Eywa through this channel, deleting the channel will result in connection failures.**
+
+**request**
+
+```bash
+  curl -XDELETE -H 'Authentication: <auth_token>' http://<eywa_server>:<eywa_port>/admin/channels/<channel_id>
+```
+
+**response**
+
+```bash
+  200 OK
+```
+
+#### Create a Channel
+
+**request**
+
+```bash
+curl -XPOST -H 'Authentication: <auth_token>' "http://<eywa_server>:<eywa_port>/admin/channels" -d'
+{
+  "name": "hotel monitoring",
+  "description": "This is a channel created for monitoring hotel.",
+  "tags": [
+    "hotel",
+    "building",
+    "floor",
+    "room",
+    "room_type"
+  ],
+  "fields": {
+    "brightness": "int",
+    "co2": "int",
+    "cooler": "boolean",
+    "humidity": "int",
+    "light1": "boolean",
+    "light2": "boolean",
+    "pm2_5": "int",
+    "sound": "int",
+    "temperature": "float"
+  },
+  "access_tokens": [
+    "abcdefg"
+  ]
+}
+'
+```
+
+**response**
+
+```json
+{
+  "id": "GDE3N17PA5gXAlVj",
+  "name": "hotel monitoring",
+  "description": "This is a channel created for monitoring hotel."
+}
+```
+
+**Don't worry about all these complex data structure, our admin panel and command line tool will take care of all these.**
+
+#### Update a Channel
+
+**request**
+
+```bash
+curl -XPUT -H 'Authentication: <auth_token>' "http://<eywa_server>:<eywa_port>/admin/channels/<channel_id>" -d'
+{
+  "name": "updated name"
+}
+'
+```
+
+This simply updates the channel name.
+
+**response**
+
+```bash
+  200 OK
+```
 
 
 
