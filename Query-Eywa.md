@@ -7,6 +7,7 @@ For better understanding, let's take a look at some example data.
 
 ```json
 {
+  "id": "GDE3N17PA5gXAlVj",
   "name": "water level",
   "description": "This is a channel for monitoring water level in two places by two reporters.",
   "fields": {
@@ -180,7 +181,7 @@ GET http://<eywa_ip>:<eywa_port>/admin/channels/<channel_id>/raw?tags=<tagging e
 **example**
 
 ```
-GET http://<eywa_ip>:<eywa_port>/admin/channels/1/raw?tags=reporter:eq:mike&time_range=1449436224077:1449436235379&nop=true
+GET http://<eywa_ip>:<eywa_port>/admin/channels/GDE3N17PA5gXAlVj/raw?tags=reporter:eq:mike&time_range=1449436224077:1449436235379&nop=true
 ```
 
 **response**
@@ -201,7 +202,7 @@ GET http://<eywa_ip>:<eywa_port>/admin/channels/<channel_id>/raw?tags=<tagging e
 **example**
 
 ```
-GET http://<eywa_ip>:<eywa_port>/admin/channels/1/raw?tags=reporter:eq:mike&time_range=1449436224077:1449436235379&nop=false
+GET http://<eywa_ip>:<eywa_port>/admin/channels/GDE3N17PA5gXAlVj/raw?tags=reporter:eq:mike&time_range=1449436224077:1449436235379&nop=false
 ```
 
 **response**
