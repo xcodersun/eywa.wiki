@@ -20,16 +20,16 @@ Here is a table of configs for Eywa:
 |security.dashboard.aes.iv|  123456789abcdefg|AES iv for pairing with AES key. You need to change it to 16 bytes string. |
 |security.ssl.cert_file| |Location of SSL certificate file. Leave it blank if you don't want to use SSL. |
 |security.ssl.key_file| |Location of SSL key file. Leave it blank if you don't want to use SSL. |
-|websocket_connections.registry|  memory |Registry which stores the information about the connections. So far we only support in-memory registry. Redis, Dynamo, or Other key-value stores will be supported soon. |
-|websocket_connections.nshards|  8|Number of shards that tracks websocket connections. Tune this with respect to number of your cpu cores. Suggested value is from 2 x nproc to 3 x nproc. |
-|websocket_connections.init_shard_size|  1024|Initial size of each shard. Increase this if you have more than 10k devices to get connected at the time of starting Eywa. |
-|websocket_connections.request_queue_size| 8|Each websocket connection can queue up some requests. Increasing this size if you have bursts of requests going into one single connection and that connection won't be able to consume quickly. Any request that gets backlogged beyond this size, will be dropped and returned as failure. |
-|websocket_connections.timeouts.write|  4 seconds| If the request to the client takes more than this value, connection will be considered dead. |
-|websocket_connections.timeouts.read|  5 minutes |Websocket clients need to regularly Ping Eywa in order to keep the connection alive. Tune this parameter if your client pings less often than per 5 min. |
-|websocket_connections.timeouts.request|  4 seconds|If the requests are not sent successfully within this value, request will be considered failure. The cause can either be connection slowness or too many requests are queued up. Connection won't be considered dead as oppose to `websocket_connections.timeouts.write`. |
-|websocket_connections.timeouts.response|  16 seconds|For some requests that require clients' response, the requester waits for this amount of time. Increase it if you know you local network is slow. |
-|websocket_connections.buffer_sizes.read|  1024 bytes |The buffer size for reading from the client. |
-|websocket_connections.buffer_sizes.write| 1024 bytes |  The buffer size for writing to the client. |
+|connections.registry|  memory |Registry which stores the information about the connections. So far we only support in-memory registry. Redis, Dynamo, or Other key-value stores will be supported soon. |
+|connections.nshards|  8|Number of shards that tracks connections. Tune this with respect to number of your cpu cores. Suggested value is from 2 x nproc to 3 x nproc. |
+|connections.init_shard_size|  1024|Initial size of each shard. Increase this if you have more than 10k devices to get connected at the time of starting Eywa. |
+|connections.websocket.request_queue_size| 8|Each websocket connection can queue up some requests. Increasing this size if you have bursts of requests going into one single connection and that connection won't be able to consume quickly. Any request that gets backlogged beyond this size, will be dropped and returned as failure. |
+|connections.websocket.timeouts.write|  4 seconds| If the request to the client takes more than this value, connection will be considered dead. |
+|connections.websocket.timeouts.read|  5 minutes |Websocket clients need to regularly Ping Eywa in order to keep the connection alive. Tune this parameter if your client pings less often than per 5 min. |
+|connections.websocket.timeouts.request|  4 seconds|If the requests are not sent successfully within this value, request will be considered failure. The cause can either be connection slowness or too many requests are queued up. Connection won't be considered dead as oppose to `websocket_connections.timeouts.write`. |
+|connections.websocket.timeouts.response|  16 seconds|For some requests that require clients' response, the requester waits for this amount of time. Increase it if you know you local network is slow. |
+|connections.websocket.buffer_sizes.read|  1024 bytes |The buffer size for reading from the client. |
+|connections.websocket.buffer_sizes.write| 1024 bytes |  The buffer size for writing to the client. |
 |indices.disable|  false |Turn this on if you don't want to index your data.  |
 |indices.host|  localhost|The Elasticsearch host. |
 |indices.port|  9200 |The Elasticsearch port. |
