@@ -37,7 +37,7 @@ You will need to define the expected data and their types in fields. Supported d
 
 #### tags
 
-Tags are interesting, it tells more information about the data. In this example, it tells Eywa that the current data is sent from which room, which floor, and what room type. So that when you query Eywa for aggregations, these tags can help filter out different results, make sure you are only looking at the data you are interested in. 
+Tags are interesting, it tells more information about the data. In this example, it tells Eywa that the current data is sent from which room, which floor, and what room type. So that when you query Eywa for aggregations, these tags can help filter out different results, making sure you are only looking at the data you are interested in. 
 
 #### access_tokens
 
