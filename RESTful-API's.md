@@ -286,7 +286,9 @@ This simply updates the channel name.
   200 OK
 ```
 
+#### Query Eywa
 
+This is explained in detail in the section of [Query](https://github.com/vivowares/eywa/wiki/Query-Eywa)
 
 API Endpoints
 -------------
