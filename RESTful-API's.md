@@ -290,5 +290,77 @@ This simply updates the channel name.
 
 This is explained in detail in the section of [Query Eywa](https://github.com/vivowares/eywa/wiki/Query-Eywa)
 
+#### Get Current Connection Count
+
+**request**
+
+```bash
+  curl -XGET -H 'Authentication: <auth_token>' "http://<eywa_server>:<eywa_port>/admin/connections/count"
+```
+
+**response**
+
+```json
+{"count": 500}
+```
+
+#### Get a connection status for a specific device
+
+**request**
+
+```bash
+curl -XGET -H 'Authentication: <auth_token>' "http://<eywa_server>:<eywa_port>/admin/channels/<channel_id>/devices/<device_id>/status"
+```
+
+**response**
+
+```json
+{
+  "channel": "hotel monitoring",
+  "status": "online",
+  "identifier": "marriott-building-1-floor-1-room-2"
+}
+```
+
+You can even ask for connection history by appending `history=true` parameter. Eywa returns the most recent 100 connection activities for that device
+
+```bash
+curl -XGET -H 'Authentication: <auth_token>' "http://<eywa_server>:<eywa_port>/admin/channels/<channel_id>/devices/<device_id>/status?history=true"
+```
+
+**response**
+
+```json
+{
+  "channel": "hotel monitoring",
+  "status": "offline",
+  "identifier": "marriott-building-1-floor-1-room-2",
+  "histories": [
+    {
+      "activity": "disconnect",
+      "timestamp": "2016-03-12T09:38:27.056Z",
+      "connection_type": "websocket",
+      "duration": 125309
+    },
+    {
+      "activity": "connect",
+      "timestamp": "2016-03-12T09:36:21.745Z",
+      "connection_type": "websocket"
+    },
+    {
+      "activity": "disconnect",
+      "timestamp": "2016-03-12T07:54:47.65Z",
+      "connection_type": "websocket",
+      "duration": 96249
+    },
+    {
+      "activity": "connect",
+      "timestamp": "2016-03-12T07:53:11.4Z",
+      "connection_type": "websocket"
+    }
+  ]
+}
+```
+
 API Endpoints
 -------------
