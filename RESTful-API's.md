@@ -399,7 +399,7 @@ whatever response from the device
 API Endpoints
 -------------
 
-**We strongly go against to expose these API endpoints directly to your mobile app, because it makes Eywa vulnerable for various of attacks.** These endpoints designed for your other application layer service inside of your virtual private network. You should do more authentication, encryption in your application layer services instead of relying everything on Eywa.
+**We strongly go against to expose these API endpoints directly to your mobile app, because it makes Eywa vulnerable for various of attacks.** These endpoints are designed for your application layer services inside of same virtual private network. You should do more authentication, encryption in your application layer instead of relying everything on Eywa.
 
 Currently 5 API endpoints are exposed
 
@@ -410,3 +410,5 @@ GET  http://<eywa_server>:<eywa_port>/channels/<channel_id>/devices/<device_id>/
 POST http://<eywa_server>:<eywa_port>/channels/<channel_id>/devices/<device_id>/send
 POST http://<eywa_server>:<eywa_port>/channels/<channel_id>/devices/<device_id>/request"
 ```
+
+To make these API calls, you will need to carry a `Api-Token` header in each request. The accepted api token can be configured in [configuration file](https://github.com/vivowares/eywa/wiki/Configuration-Details) and updated dynamically.
