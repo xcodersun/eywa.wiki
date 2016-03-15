@@ -7,7 +7,6 @@ via HTTP
 --------
 
 ### Push Data to Eywa
-### Long Polling from Eywa
 
 By using http requests, devices can only upload data, while websocket connection enables the control of devices. 
 
@@ -24,6 +23,9 @@ curl -XPOST -H "AccessToken: abcdefg" "http://localhost:8081/channels/<channel_i
 }'
 ```
 We assume you have already read the example [channel definition](https://github.com/vivowares/eywa/wiki/Basic-Concepts#channel). And you can see that tag values are appended in the url params. Field values are provided in json format.
+
+### Long Polling from Eywa
+
 
 via Websocket
 -------------
