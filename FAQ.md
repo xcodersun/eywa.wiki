@@ -39,6 +39,6 @@ Once you have your certificate ready, simply put them on your server and mention
 ```yaml
   security:
     ssl:
-      certfile:  <path/to/cert/file>
-      keyfile:   <path/to/key/file>
+      cert_file:  <path/to/cert/file>
+      key_file:   <path/to/key/file>
 ```
