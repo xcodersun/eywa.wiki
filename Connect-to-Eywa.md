@@ -6,6 +6,9 @@ After defining your channel, you can use either websocket or make individual htt
 via HTTP
 --------
 
+### Push Data to Eywa
+### Long Polling from Eywa
+
 By using http requests, devices can only upload data, while websocket connection enables the control of devices. 
 
 A typical RESTful http request would be:
