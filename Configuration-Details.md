@@ -65,3 +65,23 @@ Here is a table of configs for Eywa:
 
 Dynamic Configs via API
 -----------------------
+
+There are a few settings can be updated via [Admin API](https://github.com/vivowares/eywa/wiki/RESTful-API's#admin-endpoints). They are:
+
+```yaml
+security.dashboard.username:
+security.dashboard.password:
+security.dashboard.token_expiry:
+security.api_key:
+connections.http.timeouts.long_polling:
+connections.websocket.request_queue_size:
+connections.websocket.timeouts.write:
+connections.websocket.timeouts.read:
+connections.websocket.timeouts.request:
+connections.websocket.timeouts.response:
+connections.websocket.buffer_sizes.write:
+connections.websocket.buffer_sizes.read:
+indices.disable:
+```
+
+Please check the [API Doc](https://github.com/vivowares/eywa/wiki/RESTful-API's#update-the-settings-dynamically) for how to update them dynamically.
