@@ -17,6 +17,8 @@ There are a couple of things remaining on Eywa's list. This page contains a grow
 - [ ] Custom Web hooks
 - [ ] Custom Monitors
 - [ ] M2M (machine to machine) communication
+- [x] Websocket Connection
+- [x] HTTP Long Polling
 - [ ] MQTT integration
 - [x] Dockerized image
 
