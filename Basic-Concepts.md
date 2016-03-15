@@ -47,4 +47,4 @@ For more details about how to connect to Eywa, please move to [Connect to Eywa](
 
 ***
 
-**Channel management can be done via our Dashboard. However before it is released, you can use our [command line tool](https://github.com/vivowares/eywa/wiki/Development-Tools) for interactively talk to Eywa. The same tool can also help you check the status of connected devices and the indexed data sent from device for debugging.**
+**Channel management can be done via our Dashboard. However before our dashboard is released, you can use our [command line tool](https://github.com/vivowares/eywa/wiki/Development-Tools) to interactively talk to Eywa. The same tool can also help you check the status of connected devices and the indexed data sent from device for debugging.**
