@@ -93,7 +93,7 @@ GET http://<eywa_ip>:<eywa_port>/admin/channels/<channel_id>/value?field=<field>
 
 `tags` is optional.
 
-**Here we are using `Admin Endpoints` for querying the data. These admin endpoints are used for data visualization and also in the [command line tools](https://github.com/vivowares/eywa/wiki/Development-Tools). However, if you want to enable the query interface for your customer, say your mobile app. You can use Eywa's [API Endpoints]()**.
+**Here we are using `Admin Endpoints` for querying the data. These admin endpoints are used for data visualization and also in the [command line tools](https://github.com/vivowares/eywa/wiki/Development-Tools). However, if you want to enable the query interface for your customer, say your mobile app. You can use Eywa's [API Endpoints](https://github.com/vivowares/eywa/wiki/RESTful-API's#api-endpoints)**.
 
 **example**
 
