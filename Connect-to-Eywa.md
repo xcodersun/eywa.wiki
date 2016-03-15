@@ -29,7 +29,7 @@ We assume you have already read the example [channel definition](https://github.
 While http post requests help devices to send interesting data, http long-polling helps to send signal back to devices. A typical long-polling request looks like:
 
 ```bash
-curl -XPOST -H "AccessToken: abcdefg" "http://localhost:8081/channels/<channel_id>/devices/<device_id>/poll?building=west-1&floor=3&room=1102&room_type=luxry" -d '{
+curl -XGET -H "AccessToken: abcdefg" "http://localhost:8081/channels/<channel_id>/devices/<device_id>/poll?building=west-1&floor=3&room=1102&room_type=luxry" -d '{
   "brightness": 5,
   "cooler": true,
   "humidity": 75,
