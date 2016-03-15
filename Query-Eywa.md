@@ -86,7 +86,7 @@ Since the value is aggregated according to `summary_type`, the returned value wo
 **request**
 
 ```bash
-GET /channels/<channel_id>/value?field=<field>&tags=<tagging expression>&summary_type=<summary_type>&time_range=<time_range expression>
+GET http://<eywa_ip>:<eywa_port>/admin/channels/<channel_id>/value?field=<field>&tags=<tagging expression>&summary_type=<summary_type>&time_range=<time_range expression>
 ```
 
 `field`, `summary_type`, and `time_range` are required.
