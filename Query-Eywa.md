@@ -8,6 +8,7 @@ For better understanding, let's take a look at some example data.
 ```json
 {
   "name": "water level",
+  "description": "This is a channel for monitoring water level in two places by two reporters."
   "fields": {
     "depth": "int",
     "width": "int"
