@@ -39,7 +39,7 @@ curl -XPOST -H "AccessToken: abcdefg" "http://localhost:8081/channels/<channel_i
 }'
 ```
 
-The only differences here are the url and http method. The url here is tailed with `poll` instead of `push` from last example. And we use `GET` for long-polling connections. With this example, Eywa will also index the data from the payload, and wait for signals that will be sent to device. Each long-polling connection times out in 10 minutes by default, while it's tunable through the configuration file or [via API](https://github.com/vivowares/eywa/wiki/Configuration-Details#dynamic-configs-via-api).
+The only differences here are the url and http method. The url here is tailed with `poll` instead of `push` from last example. And we use `GET` for long-polling connections. With this example, Eywa will also index the data from the payload, and wait for signals that will be sent to device. Each long-polling connection times out in 10 minutes by default, while it's tunable through the [configuration file](https://github.com/vivowares/eywa/wiki/Configuration-Details#configuration-file) or [via API](https://github.com/vivowares/eywa/wiki/Configuration-Details#dynamic-configs-via-api).
 
 via Websocket
 -------------
