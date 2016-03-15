@@ -97,3 +97,17 @@ As you can see, **the message_id responded back to server has to be the same as 
 
 QoS of Messaging
 ----------------
+
+[QoS](https://en.wikipedia.org/wiki/Quality_of_service) is a concept of how reliable a message is passed to the receiver in network messaging.
+
+For QoS=0, message is sent at most once.
+
+For QoS=1, message is sent at least once.
+
+For QoS=2, message is sent exactly once.
+
+With our http long-polling, message is sent under QoS=0. Device is not guaranteed to receive the message under certain situation, network congestion for example.
+
+With our websocket connection, the *Send* message type is of QoS=0, while the *Request* message type is of QoS=1. Devices need to response back to indicate of receival of message.
+
+We have a plan to integrate Eywa with [MQTT](http://mqtt.org/), which enables QoS=2. Please stay tuned and check out our [Road Map](https://github.com/vivowares/eywa/wiki/Road-Map) or [forum](https://groups.google.com/forum/#!forum/goeywa).
