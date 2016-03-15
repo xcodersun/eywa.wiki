@@ -32,6 +32,7 @@ service:
   api_port: 8080
   device_port: 8081
   pid_file: /var/eywa/eywa.pid
+  assets:
 security:
   dashboard:
     username: root
@@ -43,19 +44,24 @@ security:
   ssl:
     cert_file:
     key_file:
-websocket_connections:
+  api_key: dRiftingcLouds
+connections:
   registry: memory
   nshards: 16
   init_shard_size: 4096
-  request_queue_size: 8
-  timeouts:
-    write: 8s
-    read: 600s
-    request: 8s
-    response: 16s
-  buffer_sizes:
-    read: 512
-    write: 512
+  http:
+    timeouts:
+      long_polling: 600s
+  websocket:
+    request_queue_size: 8
+    timeouts:
+      write: 8s
+      read: 600s
+      request: 8s
+      response: 16s
+    buffer_sizes:
+      read: 512
+      write: 512
 indices:
   disable: true
   host: localhost
