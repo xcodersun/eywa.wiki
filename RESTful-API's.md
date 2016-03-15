@@ -404,11 +404,11 @@ API Endpoints
 Currently 5 API endpoints are exposed
 
 ```
-GET  http://<eywa_server>:<eywa_port>/channels/<channel_id>/value
-GET  http://<eywa_server>:<eywa_port>/channels/<channel_id>/series
-GET  http://<eywa_server>:<eywa_port>/channels/<channel_id>/devices/<device_id>/status"
-POST http://<eywa_server>:<eywa_port>/channels/<channel_id>/devices/<device_id>/send
-POST http://<eywa_server>:<eywa_port>/channels/<channel_id>/devices/<device_id>/request"
+GET  http://<eywa_server>:<eywa_port>/api/channels/<channel_id>/value
+GET  http://<eywa_server>:<eywa_port>/api/channels/<channel_id>/series
+GET  http://<eywa_server>:<eywa_port>/api/channels/<channel_id>/devices/<device_id>/status"
+POST http://<eywa_server>:<eywa_port>/api/channels/<channel_id>/devices/<device_id>/send
+POST http://<eywa_server>:<eywa_port>/api/channels/<channel_id>/devices/<device_id>/request"
 ```
 
-To make these API calls, you will need to carry a `Api-Token` header in each request. The accepted api token can be configured in [configuration file](https://github.com/vivowares/eywa/wiki/Configuration-Details) and updated dynamically.
+Their responses are exactly the same as admin endpoints. However, to make these API calls, instead of login every 24 hours, you will need to carry a `Api-Token` header in each request. The accepted api token can be configured in [configuration file](https://github.com/vivowares/eywa/wiki/Configuration-Details) and updated dynamically.
