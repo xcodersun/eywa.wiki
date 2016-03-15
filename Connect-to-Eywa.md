@@ -106,7 +106,7 @@ For QoS=1, message is sent at least once.
 
 For QoS=2, message is sent exactly once.
 
-With our http long-polling, message is sent under QoS=0. Device is not guaranteed to receive the message under certain situation, network congestion for example.
+With our http long-polling, message is sent under QoS=0. Device is not guaranteed to receive the message under certain situations. Network congestion for example.
 
 With our websocket connection, the *Send* message type is of QoS=0, while the *Request* message type is of QoS=1. Devices need to response back to indicate of receival of message.
 
