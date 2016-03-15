@@ -27,7 +27,7 @@ Table of Contents
   * [Query for Time Series](https://github.com/vivowares/eywa/wiki/Query-Eywa#query-for-time-series)
   * [Query for Raw Data](https://github.com/vivowares/eywa/wiki/Query-Eywa#query-for-raw-data)
 * [RESTful API's](https://github.com/vivowares/eywa/wiki/RESTful-API's)
-* [Development Tools](https://github.com/vivowares/eywa/wiki/Development-Tools)
+* [Command Line Tool](https://github.com/vivowares/eywa/wiki/Command-Line-Tool)
 * [Performance](https://github.com/vivowares/eywa/wiki/Performance)
 * [Road Map](https://github.com/vivowares/eywa/wiki/Road-Map)
 * [Setup for Dev/Test](https://github.com/vivowares/eywa/wiki/Setup-for-Dev-and-Test)
