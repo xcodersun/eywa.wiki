@@ -40,7 +40,7 @@ Here is a table of configs for Eywa:
 |indices.number_of_shards|  8|The number of shards of time series data. The default value may gave you enough performance already. |
 |indices.number_of_replicas|  0|The number of replicas of time series data. If you are running with micro services separately and you need data redundancy, increase this value. But indexing latency will be introduced.|
 |indices.ttl_enabled| false| Enable the data retention. |
-|indices.ttl|  14 days |The time series data retention period.|
+|indices.ttl|  `<none>` |The time series data retention period.|
 |database.db_type|  sqlite3|The type of database, default: sqlite3.  MySql or Postgres will be supported soon.|
 |database.db_file|  /var/eywa/eywa.db|The database file for sqlite3. |
 |logging.eywa.filename| /var/eywa/eywa.log|The log filename for Eywa's main logger. | 
