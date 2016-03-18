@@ -33,7 +33,7 @@ Table of Contents
 * [Performance](https://github.com/vivowares/eywa/wiki/Performance)
 * [Road Map](https://github.com/vivowares/eywa/wiki/Road-Map)
 * [Setup for Dev/Test](https://github.com/vivowares/eywa/wiki/Setup-for-Dev-and-Test)
-* [FAQ & What you need to know before launching Eywa in production](https://github.com/vivowares/eywa/wiki/FAQ)
+* [FAQ & What you need to know before launching Eywa in production](https://github.com/vivowares/eywa/wiki/FAQ-&-What-you-need-to-know-before-launching-Eywa-in-production)
   * [Change Username and Password](https://github.com/vivowares/eywa/wiki/FAQ#change-username-and-password)
   * [Change AES Credentials](https://github.com/vivowares/eywa/wiki/FAQ#change-aes-credentials)
   * [Use SSL](https://github.com/vivowares/eywa/wiki/FAQ#use-ssl)
