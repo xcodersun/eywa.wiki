@@ -46,6 +46,18 @@ Once you have your certificate ready, simply put them on your server and mention
 Data Retention
 --------------
 
-Downloading Data
+With default configuration, data is stored permanently. However, as your devices are sending data on a daily base, Eywa won't be able to hold all the data, unless, you are running Eywa with infinite storage. So, to tell Eywa how long data should be kept, you just need to modify the [configuration](https://github.com/vivowares/eywa/wiki/Configuration-Details#configuration-file) file with `indices.ttl_enabled` set to `true`, and provide a ttl value with `indices.ttl`. 
+
+```yaml
+indices:
+  ttl_enabled: true
+  ttl: 14d
+```
+
+The above example sets the `ttl` to be 2 weeks. 
+
+**Note that ttl of an indexed data won't be changed. That means if you have data that was not set with ttl they will never expire, even if you have just changed the ttl. We will provide an API to help deleting those data. And once you changed the config, you will need to restart the container, which will setup the ES configuration for you again and make the ttl enabled. **
+
+Download Data
 ----------------
 
