@@ -37,3 +37,5 @@ Table of Contents
   * [Change Username and Password](https://github.com/vivowares/eywa/wiki/FAQ#change-username-and-password)
   * [Change AES Credentials](https://github.com/vivowares/eywa/wiki/FAQ#change-aes-credentials)
   * [Use SSL](https://github.com/vivowares/eywa/wiki/FAQ#use-ssl)
+  * [Data Retention](https://github.com/vivowares/eywa/wiki/FAQ#data-retention)
+  * [Download Data](https://github.com/vivowares/eywa/wiki/FAQ#download-data)
