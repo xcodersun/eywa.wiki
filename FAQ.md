@@ -61,3 +61,6 @@ The above example sets the `ttl` to be 2 weeks.
 Download Data
 ----------------
 
+So you know data can be expired, and you can't store data in Eywa forever. And more importantly, you need your data for other sorts of processing, such as archiving, data mining, or more. How do you download the data from Eywa?
+
+Please check the API for [downloading raw data](https://github.com/vivowares/eywa/wiki/Query-Eywa#query-for-raw-data) for details.
