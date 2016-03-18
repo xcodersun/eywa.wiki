@@ -42,3 +42,6 @@ Once you have your certificate ready, simply put them on your server and mention
       cert_file:  <path/to/cert/file>
       key_file:   <path/to/key/file>
 ```
+
+Where is my data stored and how do I download it
+------------------------------------------------
