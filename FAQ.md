@@ -56,7 +56,7 @@ indices:
 
 The above example sets the `ttl` to be 2 weeks. 
 
-**Note that ttl of an indexed data won't be changed. That means if you have data that was not set with ttl they will never expire, even if you have just changed the ttl. We will provide an API to help deleting those data. And once you changed the config, you will need to restart the container, which will setup the ES configuration for you again and make the ttl enabled.**
+**Note that ttl of an indexed data won't be changed. That means if you have data that was not set with ttl they will never expire, even if you have just changed the ttl. We will provide an API to help delete those data. And once you changed the config, you will need to restart the container, which will setup the ES configuration for you again and make the ttl enabled.**
 
 Download Data
 ----------------
