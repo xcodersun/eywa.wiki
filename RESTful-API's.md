@@ -1,7 +1,7 @@
 Admin Endpoints
 ---------------
 
-#### Login Eywa via as Admin
+#### Login Eywa as Admin
 
 This endpoint is used to login Eywa, and get the `auth_token` for later communication.
 
