@@ -2,6 +2,8 @@ When we talk about the performance of Eywa, we are usually talking about how man
 
 Test Setup
 ----------
+##### Eywa Version
+v0.9.1
 
 ##### **Server Configuration:**
 
