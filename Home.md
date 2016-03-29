@@ -30,6 +30,7 @@ Table of Contents
   * [Admin Endpoints](https://github.com/vivowares/eywa/wiki/RESTful-API's#admin-endpoints)
   * [API Endpoints](https://github.com/vivowares/eywa/wiki/RESTful-API's#api-endpoints)
 * [Command Line Tool](https://github.com/vivowares/eywa/wiki/Command-Line-Tool)
+  * [Attach to Eywa/Connection](https://github.com/vivowares/eywa/wiki/Command-Line-Tool#attach-to-eywaconnections)
 * [Performance](https://github.com/vivowares/eywa/wiki/Performance)
 * [Road Map](https://github.com/vivowares/eywa/wiki/Road-Map)
 * [Setup for Dev/Test](https://github.com/vivowares/eywa/wiki/Setup-for-Dev-and-Test)
