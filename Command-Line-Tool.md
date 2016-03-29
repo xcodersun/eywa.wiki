@@ -5,8 +5,10 @@ At the time of wring this script, we were running `ruby 2.3.0`. So if you see an
 Detailed helper messages will be printed if you type `ruby eywa_tools.rb --help`. Below is a list of functions it provides:
 
 * Channel Management (list,show,create,delete,update)
-* Check Connection Status, Connection Count
+* Check Connection Status, Connection Count, Scan Connections
 * Query Data from Index
 * Download Raw Data
 * Check/Update Eywa settings
 * Send Signal to Device
+* Attach to Eywa's log
+* Attach to a particular connection, and listen to it's upstream/downstream conversations. 
