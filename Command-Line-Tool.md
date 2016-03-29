@@ -17,7 +17,7 @@ Detailed helper messages will be printed if you type `ruby eywa_tools.rb --help`
 Attach to Eywa/Connections
 --------------------------
 
-There is a reason why this takes a uniq section. This is actually why the project is called Eywa, and how useful it is.
+There is a reason why this takes a unique section. This is actually why the project is called Eywa, and how useful it is.
 
 Often times when you are debugging with your hardware devices, you want to see the logs on the server and check the communication between Eywa and your device. There is usually lack of a way for you to easy get visual on both sides. 
 
