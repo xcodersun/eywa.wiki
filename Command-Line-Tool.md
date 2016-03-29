@@ -11,4 +11,4 @@ Detailed helper messages will be printed if you type `ruby eywa_tools.rb --help`
 * Check/Update Eywa settings
 * Send Signal to Device
 * Attach to Eywa's log
-* Attach to a particular connection, and listen to it's upstream/downstream conversations. 
+* Attach to a Connection
