@@ -3,7 +3,8 @@ There are a couple of things remaining on Eywa's list. This page contains a grow
 - [x] Connection Manager
 - [x] Device Control
 - [ ] Admin Panel
-- [x] Command Line Development Tools
+- [x] Command Line Tools
+- [x] Connection Attach Mode
 - [x] Basic Authentication
 - [x] SSL protection
 - [x] Data Indexing
