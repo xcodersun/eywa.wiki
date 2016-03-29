@@ -48,9 +48,9 @@ security:
     key_file:
   api_key: dRiftingcLouds
 connections:
-  registry: memory                               # deprecated in version higher than v0.9.1
-  nshards: 16                                    # deprecated in version higher than v0.9.1
-  init_shard_size: 4096                          # deprecated in version higher than v0.9.1
+  registry: memory                 # deprecated in version higher than v0.9.1
+  nshards: 16                      # deprecated in version higher than v0.9.1
+  init_shard_size: 4096            # deprecated in version higher than v0.9.1
   http:
     timeouts:
       long_polling: 600s
