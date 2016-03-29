@@ -23,9 +23,6 @@ Here is a table of configs for Eywa:
 |security.dashboard.aes.iv|  123456789abcdefg|AES iv for pairing with AES key. You need to change it to 16 bytes string. |
 |security.ssl.cert_file| |Location of SSL certificate file. Leave it blank if you don't want to use SSL. |
 |security.ssl.key_file| |Location of SSL key file. Leave it blank if you don't want to use SSL. |
-|connections.registry|  memory |Registry which stores the information about the connections. So far we only support in-memory registry. Redis, Dynamo, or Other key-value stores will be supported soon. |
-|connections.nshards|  8|Number of shards that tracks connections. Tune this with respect to number of your cpu cores. Suggested value is from 2 x nproc to 3 x nproc. |
-|connections.init_shard_size|  1024|Initial size of each shard. Increase this if you have more than 10k devices to get connected at the time of starting Eywa. |
 |connections.http.long_polling|  600 seconds|For http long polling, the server timeouts every 600 seconds. Client needs to establish connection again after that.|
 |connections.websocket.request_queue_size| 8|Each websocket connection can queue up some requests. Increasing this size if you have bursts of requests going into one single connection and that connection won't be able to consume quickly. Any request that gets backlogged beyond this size, will be dropped and returned as failure. |
 |connections.websocket.timeouts.write|  4 seconds| If the request to the client takes more than this value, connection will be considered dead. |
