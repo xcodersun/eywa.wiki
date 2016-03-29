@@ -69,8 +69,8 @@ Send:     3
 Response: 4
 ```
 
-#### Send
-> To upload metrics to server, you will pick *Send* message. A typical data format would be:
+#### Upload *upstream*
+> To upload metrics to server, you will pick *Upload* message. The uploaded messages are indexed asynchronously. A typical data format would be:
 
 ```bash
 1|<message_id>|{"brightness":5,"cooler":true}
@@ -78,11 +78,18 @@ Response: 4
 
 **message_id** is used to identify each individual message on server side. A recommended message_id can simply be the timestamp from epoch.
 
-#### Request & Response
-> A *Request* message is used for server to send synchronous control message to the client, expecting the client to send back a *Response* message. A typical *Request* message could be something like:
+#### Send *downstream*
+> *Send* message type is sent from Eywa, and received by device. It is usually used for sending asynchronous commands. Upon receiving this message, device doesn't need to reply to Eywa. Example:
 
 ```bash
-2|1456959587000|{"cooler":true}
+3|<message_id>|turn off lights
+```
+
+#### Request & Response
+> A *Request* message is used for server to send **synchronous** message to the client, expecting the client to send back a *Response* message. A typical *Request* message could be something like:
+
+```bash
+2|1456959587000|turn on cooler
 ```
 
 This message is telling the client to turn on the cooler. To respond back to server, a client should send back a *Response* message:
@@ -109,6 +116,6 @@ For QoS=2, message is sent exactly once.
 
 With our http long-polling, message is sent under QoS=0. Device is not guaranteed to receive the message under certain situations. Network congestion for example.
 
-With our websocket connection, the *Send* message type is of QoS=0, while the *Request* message type is of QoS=1. Devices need to response back to indicate of receival of message.
+With our websocket connection, the *Upload* and *Send* message types are of QoS=0, while the *Request* message type is of QoS=1. Devices need to response back to indicate of receival of message.
 
 We have a plan to integrate Eywa with [MQTT](http://mqtt.org/), which enables QoS=2. Please stay tuned and check out our [Road Map](https://github.com/vivowares/eywa/wiki/Road-Map) or [forum](https://groups.google.com/forum/#!forum/goeywa).
