@@ -63,8 +63,9 @@ A websocket Ping message is a standard PingMessage type defined in [RFC 6455](ht
 There are 3 major types of messages supported so far:
 
 ```yaml
-Send:     1
+Upload:   1
 Request:  2
+Send:     3
 Response: 4
 ```
 
