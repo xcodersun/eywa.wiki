@@ -98,6 +98,17 @@ We suggest to use [gvm](https://github.com/moovweb/gvm) to manage golang version
   gvm uninstall go1.4
 ```
 
+There is known issue with compiling Go on [macOS Sierra](https://github.com/golang/go/issues/17182) and go1.7.1 is the only one that starts working on macOS Sierra. So please following the solution to install Go.
+
+```bash
+  gvm install go1.7.1
+  gvm use go1.7.1
+  export GOROOT_BOOTSTRAP=$GOROOT
+  gvm install go1.7.3
+  gvm use go1.7.3 --default
+  gvm uninstall go1.7.1
+```
+
 * Install Eywa
 
 ```bash
