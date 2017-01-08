@@ -7,9 +7,9 @@ Install all necessary components. Please follow this [instructions](https://gith
 Clone the repository to your src tree of your $GOPATH
 
 ```bash
-  mkdir -p $GOPATH/src/github.com/vivowares
-  cd $GOPATH/src/github.com/vivowares
-  git clone https://github.com/vivowares/eywa.git
+  mkdir -p $GOPATH/src/github.com
+  cd $GOPATH/src/github.com
+  git clone https://github.com/eywa.git
 ```
 
 ### Build the project
@@ -21,7 +21,7 @@ Clone the repository to your src tree of your $GOPATH
 ### Set EYWA_HOME environment variable
 
 ```bash
-  export EYWA_HOME=$GOPATH/src/github.com/vivowares/eywa
+  export EYWA_HOME=$GOPATH/src/github.com/eywa
 ```
 
 **Note that `EYWA_HOME` should be absolute path. And you may want to add this environment variable to your bash profile.**
