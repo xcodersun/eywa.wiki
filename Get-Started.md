@@ -1,6 +1,6 @@
-**If you are thinking about launching Eywa in production, please check our [FAQ](https://github.com/vivowares/eywa/wiki/FAQ-&-What-you-need-to-know-before-launching-Eywa-in-production) section to get some ideas about recommended configurations.**
+**If you are thinking about launching Eywa in production, please check our [FAQ](https://github.com/xcodersun/eywa/wiki/FAQ-&-What-you-need-to-know-before-launching-Eywa-in-production) section to get some ideas about recommended configurations.**
 
-Eywa currently uses [sqlite3](https://www.sqlite.org/) as database store, while all the indices are stored in [Elasticsearch](https://www.elastic.co/products/elasticsearch). So to install Eywa, you can either [Run with Docker](https://github.com/vivowares/eywa/wiki/Get-Started#run-with-docker), which bundles everything in one image ready to use, or [Install different components separately](https://github.com/vivowares/eywa/wiki/Get-Started#install-different-components-separately).
+Eywa currently uses [sqlite3](https://www.sqlite.org/) as database store, while all the indices are stored in [Elasticsearch](https://www.elastic.co/products/elasticsearch). So to install Eywa, you can either [Run with Docker](https://github.com/xcodersun/eywa/wiki/Get-Started#run-with-docker), which bundles everything in one image ready to use, or [Install different components separately](https://github.com/xcodersun/eywa/wiki/Get-Started#install-different-components-separately).
 
 Prerequisites
 -------------
@@ -23,15 +23,15 @@ The easiest way to install docker is through the command below provided by [DaoC
 * Running the container, with default minimal setup
 
 ```bash
-  docker run -t -d -p 8080:8080 -p 8081:8081 -e "ES_HEAP_SIZE=512m" -v /var/elasticsearch:/var/elasticsearch -v /var/eywa:/var/eywa vivowares/eywa:latest
+  docker run -t -d -p 8080:8080 -p 8081:8081 -e "ES_HEAP_SIZE=512m" -v /var/elasticsearch:/var/elasticsearch -v /var/eywa:/var/eywa eywa:latest
 ```
 
 This will download our latest docker image and start both Elasticsearch and Eywa in the same container. Elasticsearch will be using minimal configuration of 512mb memory, and Eywa will be using default setup too.
 After a couple of seconds or so, Eywa should be listening to both 8080 and 8081 ports.
 
-One thing to note about is these two directories: `/var/elasticsearch` and `/var/eywa`. The first one stores all your indices and the second one stores all your logs, metadata including [channels](https://github.com/vivowares/eywa/wiki/Basic-Concepts#channel), etc. So next time when you restart the docker or, upgrade Eywa with newer version, remember to map the same directory by `-v /var/eywa:/var/eywa` and `-v /var/elasticsearch:/var/elasticsearch` so that all your old data will be retained. 
+One thing to note about is these two directories: `/var/elasticsearch` and `/var/eywa`. The first one stores all your indices and the second one stores all your logs, metadata including [channels](https://github.com/xcodersun/eywa/wiki/Basic-Concepts#channel), etc. So next time when you restart the docker or, upgrade Eywa with newer version, remember to map the same directory by `-v /var/eywa:/var/eywa` and `-v /var/elasticsearch:/var/elasticsearch` so that all your old data will be retained. 
 
-Eywa by default looks at `/etc/eywa/eywa.yml` for configurations, if you want to provide your own configs you should also do `-v /your/config/dir:/etc/eywa`. For more details about how to configure Eywa, please check out the [Configuration](https://github.com/vivowares/eywa/wiki/Configuration-Details) section.
+Eywa by default looks at `/etc/eywa/eywa.yml` for configurations, if you want to provide your own configs you should also do `-v /your/config/dir:/etc/eywa`. For more details about how to configure Eywa, please check out the [Configuration](https://github.com/xcodersun/eywa/wiki/Configuration-Details) section.
 
 Once the docker container starts, You can check if eywa is alive by:
 
@@ -112,13 +112,13 @@ There is known issue with compiling Go on [macOS Sierra](https://github.com/gola
 * Install Eywa
 
 ```bash
-  go get github.com/vivowares/eywa
-  go install github.com/vivowares/eywa
+  go get github.com/xcodersun/eywa
+  go install github.com/xcodersun/eywa
 ```
 
 Now you have eywa installed. However, to start the service, you have to provide a configuration file at default location, `/etc/eywa/eywa.yml`.  
 
-Detailed configurations can be found in section [Configuration Details](https://github.com/vivowares/eywa/wiki/Configuration-Details). And there is an [example file](https://github.com/vivowares/eywa/blob/master/configs/eywa.example.yml) which should be able to get you started. Simply copy it form there for now. **Make sure you have the right permissions on all the paths mentioned in that file, and you are connecting Eywa to the right Elasticsearch endpoint**.
+Detailed configurations can be found in section [Configuration Details](https://github.com/xcodersun/eywa/wiki/Configuration-Details). And there is an [example file](https://github.com/xcodersun/eywa/blob/master/configs/eywa.example.yml) which should be able to get you started. Simply copy it form there for now. **Make sure you have the right permissions on all the paths mentioned in that file, and you are connecting Eywa to the right Elasticsearch endpoint**.
 
 Finally, after entering this command, you will be good to go:
 
